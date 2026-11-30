@@ -9818,7 +9818,7 @@
                     "D": {
                         "Monday": [
                             {
-                                "room": "C-407",
+                                "room": "Completed",
                                 "time": "11:30-12:50",
                                 "rescheduled": false,
                                 "is_elective": false,
@@ -9828,7 +9828,7 @@
                         ],
                         "Wednesday": [
                             {
-                                "room": "C-401",
+                                "room": "Completed",
                                 "time": "11:30-12:50",
                                 "rescheduled": false,
                                 "is_elective": false,
@@ -9850,7 +9850,7 @@
                     "E": {
                         "Tuesday": [
                             {
-                                "room": "C-402",
+                                "room": "Completed",
                                 "time": "01:00-02:20",
                                 "rescheduled": false,
                                 "is_elective": false,
@@ -9860,7 +9860,7 @@
                         ],
                         "Thursday": [
                             {
-                                "room": "C-404",
+                                "room": "Completed",
                                 "time": "01:00-02:20",
                                 "rescheduled": false,
                                 "is_elective": false,
@@ -12809,6 +12809,46 @@
                             {
                                 "room": "C-407",
                                 "time": "08:30-09:50",
+                                "rescheduled": false,
+                                "is_elective": false,
+                                "elective_group": null,
+                                "exam": false
+                            },
+                            {
+                                "room": "D-505",
+                                "time": "10:00-11:20",
+                                "rescheduled": false,
+                                "is_elective": false,
+                                "elective_group": null,
+                                "exam": false
+                            },
+                            {
+                                "room": "D-505",
+                                "time": "11:30-12:50",
+                                "rescheduled": false,
+                                "is_elective": false,
+                                "elective_group": null,
+                                "exam": false
+                            },
+                            {
+                                "room": "D-505",
+                                "time": "01:00-02:20",
+                                "rescheduled": false,
+                                "is_elective": false,
+                                "elective_group": null,
+                                "exam": false
+                            },
+                            {
+                                "room": "D-505",
+                                "time": "02:30-03:50",
+                                "rescheduled": false,
+                                "is_elective": false,
+                                "elective_group": null,
+                                "exam": false
+                            },
+                            {
+                                "room": "D-505",
+                                "time": "03:55-05:15",
                                 "rescheduled": false,
                                 "is_elective": false,
                                 "elective_group": null,
@@ -16003,35 +16043,35 @@
                 "day": "Monday",
                 "sheetName": "Monday",
                 "date": "",
-                "isoDate": "2026-11-23",
+                "isoDate": "2026-11-30",
                 "isMakeup": false
             },
             {
                 "day": "Tuesday",
                 "sheetName": "Tuesday",
                 "date": "",
-                "isoDate": "2026-11-24",
+                "isoDate": "2026-12-01",
                 "isMakeup": false
             },
             {
                 "day": "Wednesday",
                 "sheetName": "Wednesday",
                 "date": "",
-                "isoDate": "2026-11-25",
+                "isoDate": "2026-12-02",
                 "isMakeup": false
             },
             {
                 "day": "Thursday",
                 "sheetName": "Thursday",
                 "date": "",
-                "isoDate": "2026-11-26",
+                "isoDate": "2026-12-03",
                 "isMakeup": false
             },
             {
                 "day": "Friday",
                 "sheetName": "Friday",
                 "date": "",
-                "isoDate": "2026-11-27",
+                "isoDate": "2026-12-04",
                 "isMakeup": false
             },
             {
@@ -16045,7 +16085,7 @@
                 "day": "Saturday",
                 "sheetName": "Saturday",
                 "date": "",
-                "isoDate": "2026-11-28",
+                "isoDate": "2026-12-05",
                 "isMakeup": false
             },
             {
