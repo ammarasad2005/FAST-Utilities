@@ -4271,7 +4271,7 @@
                     "C1": {
                         "Wednesday": [
                             {
-                                "room": "D-413",
+                                "room": "D-416",
                                 "time": "03:00-05:45",
                                 "rescheduled": true,
                                 "is_elective": false,
@@ -9507,7 +9507,8 @@
                                 "rescheduled": false,
                                 "is_elective": false,
                                 "elective_group": null,
-                                "exam": false
+                                "exam": false,
+                                "cancelled": true
                             }
                         ]
                     },
@@ -9528,17 +9529,17 @@
                     "B": {
                         "Tuesday": [
                             {
-                                "room": "D-416",
-                                "time": "03:55-05:15",
-                                "rescheduled": true,
+                                "room": "D-501",
+                                "time": "08:30-10:15",
+                                "rescheduled": false,
                                 "is_elective": false,
                                 "elective_group": null,
                                 "exam": false
                             },
                             {
-                                "room": "D-501",
-                                "time": "08:30-10:15",
-                                "rescheduled": false,
+                                "room": "D-502",
+                                "time": "11:30-12:50",
+                                "rescheduled": true,
                                 "is_elective": false,
                                 "elective_group": null,
                                 "exam": false
@@ -9731,8 +9732,40 @@
                                 "exam": false
                             },
                             {
-                                "room": "C-110",
+                                "room": "D-413",
+                                "time": "08:30-09:50",
+                                "rescheduled": false,
+                                "is_elective": false,
+                                "elective_group": null,
+                                "exam": false
+                            },
+                            {
+                                "room": "D-413",
+                                "time": "10:00-11:20",
+                                "rescheduled": false,
+                                "is_elective": false,
+                                "elective_group": null,
+                                "exam": false
+                            },
+                            {
+                                "room": "D-413",
                                 "time": "01:00-02:20",
+                                "rescheduled": false,
+                                "is_elective": false,
+                                "elective_group": null,
+                                "exam": false
+                            },
+                            {
+                                "room": "D-413",
+                                "time": "02:30-03:50",
+                                "rescheduled": false,
+                                "is_elective": false,
+                                "elective_group": null,
+                                "exam": false
+                            },
+                            {
+                                "room": "D-413",
+                                "time": "03:55-05:15",
                                 "rescheduled": false,
                                 "is_elective": false,
                                 "elective_group": null,
@@ -15299,7 +15332,7 @@
                         ],
                         "Wednesday": [
                             {
-                                "room": "D-413",
+                                "room": "D-414",
                                 "time": "08:30-09:50",
                                 "rescheduled": false,
                                 "is_elective": false,
@@ -15497,7 +15530,7 @@
                         ],
                         "Wednesday": [
                             {
-                                "room": "D-413",
+                                "room": "D-313",
                                 "time": "10:00-11:20",
                                 "rescheduled": false,
                                 "is_elective": false,
@@ -15837,7 +15870,7 @@
                         ],
                         "Wednesday": [
                             {
-                                "room": "D-413",
+                                "room": "D-504",
                                 "time": "01:00-02:20",
                                 "rescheduled": false,
                                 "is_elective": false,
