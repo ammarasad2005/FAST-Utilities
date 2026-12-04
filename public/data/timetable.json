@@ -867,6 +867,28 @@
                             }
                         ]
                     },
+                    "C": {
+                        "Monday (Dead Week)": [
+                            {
+                                "room": "C-305",
+                                "time": "03:55-05:15",
+                                "rescheduled": false,
+                                "is_elective": false,
+                                "elective_group": null,
+                                "exam": false
+                            }
+                        ],
+                        "Thursday": [
+                            {
+                                "room": "C-308",
+                                "time": "11:55-12:50",
+                                "rescheduled": false,
+                                "is_elective": false,
+                                "elective_group": null,
+                                "exam": false
+                            }
+                        ]
+                    },
                     "B": {
                         "Tuesday": [
                             {
@@ -991,28 +1013,6 @@
                             {
                                 "room": "C-301",
                                 "time": "11:30-12:25",
-                                "rescheduled": false,
-                                "is_elective": false,
-                                "elective_group": null,
-                                "exam": false
-                            }
-                        ],
-                        "Friday": [
-                            {
-                                "room": "D-313",
-                                "time": "12:00-01:00",
-                                "rescheduled": true,
-                                "is_elective": false,
-                                "elective_group": null,
-                                "exam": false
-                            }
-                        ]
-                    },
-                    "C": {
-                        "Thursday": [
-                            {
-                                "room": "C-308",
-                                "time": "11:55-12:50",
                                 "rescheduled": false,
                                 "is_elective": false,
                                 "elective_group": null,
@@ -1224,6 +1224,16 @@
                                 "elective_group": null,
                                 "exam": false
                             }
+                        ],
+                        "Friday": [
+                            {
+                                "room": "IT Lab 1 (D-210)",
+                                "time": "10:00-12:45",
+                                "rescheduled": false,
+                                "is_elective": false,
+                                "elective_group": null,
+                                "exam": false
+                            }
                         ]
                     },
                     "A": {
@@ -1287,6 +1297,16 @@
                             {
                                 "room": "IT Lab 1 (D-210)",
                                 "time": "11:30-02:15",
+                                "rescheduled": false,
+                                "is_elective": false,
+                                "elective_group": null,
+                                "exam": false
+                            }
+                        ],
+                        "Friday": [
+                            {
+                                "room": "Rawal 1 (C-509)",
+                                "time": "02:30-05:15",
                                 "rescheduled": false,
                                 "is_elective": false,
                                 "elective_group": null,
@@ -1585,16 +1605,6 @@
                                 "elective_group": null,
                                 "exam": false
                             }
-                        ],
-                        "Friday": [
-                            {
-                                "room": "CALL-1 (A-213)",
-                                "time": "02:30-05:15",
-                                "rescheduled": false,
-                                "is_elective": false,
-                                "elective_group": null,
-                                "exam": false
-                            }
                         ]
                     },
                     "A2": {
@@ -1602,16 +1612,6 @@
                             {
                                 "room": "Kybher-3",
                                 "time": "11:30-02:15",
-                                "rescheduled": false,
-                                "is_elective": false,
-                                "elective_group": null,
-                                "exam": false
-                            }
-                        ],
-                        "Friday": [
-                            {
-                                "room": "CALL-2 (A-214)",
-                                "time": "02:30-05:15",
                                 "rescheduled": false,
                                 "is_elective": false,
                                 "elective_group": null,
@@ -1827,6 +1827,20 @@
                             }
                         ]
                     }
+                },
+                "OOP Lab": {
+                    "D": {
+                        "Friday": [
+                            {
+                                "room": "C-Rawal 4 (C-512)",
+                                "time": "02:30-05:15",
+                                "rescheduled": false,
+                                "is_elective": false,
+                                "elective_group": null,
+                                "exam": false
+                            }
+                        ]
+                    }
                 }
             },
             "repeat": {}
@@ -2037,7 +2051,7 @@
                         ],
                         "Friday": [
                             {
-                                "room": "C-302",
+                                "room": "Completed",
                                 "time": "02:30-03:50",
                                 "rescheduled": false,
                                 "is_elective": false,
@@ -2575,23 +2589,21 @@
                                 "exam": false
                             }
                         ]
-                    },
-                    "E": {
-                        "Friday": [
-                            {
-                                "room": "IT Lab 2 (D-211)",
-                                "time": "10:00-12:45",
-                                "rescheduled": false,
-                                "is_elective": false,
-                                "elective_group": null,
-                                "exam": false
-                            }
-                        ]
                     }
                 },
                 "PF Lab": {
                     "C": {
                         "Monday": [
+                            {
+                                "room": "IT Lab 1 (D-210)",
+                                "time": "02:30-05:15",
+                                "rescheduled": false,
+                                "is_elective": false,
+                                "elective_group": null,
+                                "exam": false
+                            }
+                        ],
+                        "Friday": [
                             {
                                 "room": "IT Lab 1 (D-210)",
                                 "time": "02:30-05:15",
@@ -3005,20 +3017,6 @@
                         ]
                     }
                 },
-                "Intro to DS Lab": {
-                    "A": {
-                        "Friday": [
-                            {
-                                "room": "IT Lab 4-GPU (D-203)",
-                                "time": "02:30-05:15",
-                                "rescheduled": true,
-                                "is_elective": true,
-                                "elective_group": null,
-                                "exam": false
-                            }
-                        ]
-                    }
-                },
                 "IICT": {
                     "E": {
                         "Saturday (Nov.14,2026)": [
@@ -3390,29 +3388,17 @@
                             }
                         ]
                     },
-                    "A": {
-                        "Tuesday": [
+                    "B": {
+                        "Monday (Dead Week)": [
                             {
-                                "room": "IT Lab 1 (D-210)",
-                                "time": "02:30-05:15",
-                                "rescheduled": false,
-                                "is_elective": false,
-                                "elective_group": null,
-                                "exam": false
-                            }
-                        ],
-                        "Friday": [
-                            {
-                                "room": "C-305",
-                                "time": "10:00-12:45",
+                                "room": "IT Lab 2 (D-211)",
+                                "time": "08:30-11:15",
                                 "rescheduled": true,
                                 "is_elective": false,
                                 "elective_group": null,
                                 "exam": false
                             }
-                        ]
-                    },
-                    "B": {
+                        ],
                         "Wednesday": [
                             {
                                 "room": "IT Lab 4-GPU (D-203)",
@@ -3441,10 +3427,24 @@
                                 "is_elective": false,
                                 "elective_group": null,
                                 "exam": false
-                            },
+                            }
+                        ]
+                    },
+                    "A": {
+                        "Tuesday": [
                             {
-                                "room": "Margala 1 (C-209)",
+                                "room": "IT Lab 1 (D-210)",
                                 "time": "02:30-05:15",
+                                "rescheduled": false,
+                                "is_elective": false,
+                                "elective_group": null,
+                                "exam": false
+                            }
+                        ],
+                        "Friday": [
+                            {
+                                "room": "C-305",
+                                "time": "10:00-12:45",
                                 "rescheduled": true,
                                 "is_elective": false,
                                 "elective_group": null,
@@ -3922,6 +3922,16 @@
                                 "exam": false
                             }
                         ],
+                        "Friday": [
+                            {
+                                "room": "Margala 4 (C-212",
+                                "time": "02:30-05:15",
+                                "rescheduled": true,
+                                "is_elective": false,
+                                "elective_group": null,
+                                "exam": false
+                            }
+                        ],
                         "Saturday (Nov.14,2026)": [
                             {
                                 "room": "Margala 3 (C-211)",
@@ -3954,12 +3964,77 @@
                                 "exam": false
                             }
                         ]
+                    }
+                },
+                "Seerah": {
+                    "A": {
+                        "Monday (Dead Week)": [
+                            {
+                                "room": "C-305",
+                                "time": "02:30-03:50",
+                                "rescheduled": false,
+                                "is_elective": false,
+                                "elective_group": null,
+                                "exam": false
+                            }
+                        ],
+                        "Wednesday": [
+                            {
+                                "room": "D-303",
+                                "time": "11:30-12:25",
+                                "rescheduled": false,
+                                "is_elective": false,
+                                "elective_group": null,
+                                "exam": false
+                            }
+                        ],
+                        "Saturday (Sep. 05, 2026)": [
+                            {
+                                "room": "D-301",
+                                "time": "11:30-12:25",
+                                "rescheduled": false,
+                                "is_elective": false,
+                                "elective_group": null,
+                                "exam": false
+                            }
+                        ]
+                    },
+                    "B": {
+                        "Wednesday": [
+                            {
+                                "room": "D-303",
+                                "time": "12:30-01:25",
+                                "rescheduled": false,
+                                "is_elective": false,
+                                "elective_group": null,
+                                "exam": false
+                            }
+                        ],
+                        "Saturday (Sep. 05, 2026)": [
+                            {
+                                "room": "D-303",
+                                "time": "12:30-01:25",
+                                "rescheduled": false,
+                                "is_elective": false,
+                                "elective_group": null,
+                                "exam": false,
+                                "cancelled": true
+                            }
+                        ]
                     },
                     "C": {
-                        "Friday": [
+                        "Thursday": [
                             {
-                                "room": "IT Lab 1 (D-210)",
-                                "time": "02:30-05:15",
+                                "room": "D-313",
+                                "time": "03:55-05:15",
+                                "rescheduled": true,
+                                "is_elective": false,
+                                "elective_group": null,
+                                "exam": false
+                            },
+                            {
+                                "room": "D-403",
+                                "time": "10:30-11:25",
                                 "rescheduled": false,
                                 "is_elective": false,
                                 "elective_group": null,
@@ -4285,73 +4360,6 @@
                             }
                         ]
                     }
-                },
-                "Seerah": {
-                    "A": {
-                        "Wednesday": [
-                            {
-                                "room": "D-303",
-                                "time": "11:30-12:25",
-                                "rescheduled": false,
-                                "is_elective": false,
-                                "elective_group": null,
-                                "exam": false
-                            }
-                        ],
-                        "Saturday (Sep. 05, 2026)": [
-                            {
-                                "room": "D-301",
-                                "time": "11:30-12:25",
-                                "rescheduled": false,
-                                "is_elective": false,
-                                "elective_group": null,
-                                "exam": false
-                            }
-                        ]
-                    },
-                    "B": {
-                        "Wednesday": [
-                            {
-                                "room": "D-303",
-                                "time": "12:30-01:25",
-                                "rescheduled": false,
-                                "is_elective": false,
-                                "elective_group": null,
-                                "exam": false
-                            }
-                        ],
-                        "Saturday (Sep. 05, 2026)": [
-                            {
-                                "room": "D-303",
-                                "time": "12:30-01:25",
-                                "rescheduled": false,
-                                "is_elective": false,
-                                "elective_group": null,
-                                "exam": false,
-                                "cancelled": true
-                            }
-                        ]
-                    },
-                    "C": {
-                        "Thursday": [
-                            {
-                                "room": "D-313",
-                                "time": "03:55-05:15",
-                                "rescheduled": true,
-                                "is_elective": false,
-                                "elective_group": null,
-                                "exam": false
-                            },
-                            {
-                                "room": "D-403",
-                                "time": "10:30-11:25",
-                                "rescheduled": false,
-                                "is_elective": false,
-                                "elective_group": null,
-                                "exam": false
-                            }
-                        ]
-                    }
                 }
             },
             "repeat": {}
@@ -4405,6 +4413,30 @@
                     },
                     "C2": {
                         "Thursday": [
+                            {
+                                "room": "CALL-2 (A-214)",
+                                "time": "02:30-05:15",
+                                "rescheduled": false,
+                                "is_elective": false,
+                                "elective_group": null,
+                                "exam": false
+                            }
+                        ]
+                    },
+                    "A1": {
+                        "Friday": [
+                            {
+                                "room": "CALL-1 (A-213)",
+                                "time": "02:30-05:15",
+                                "rescheduled": false,
+                                "is_elective": false,
+                                "elective_group": null,
+                                "exam": false
+                            }
+                        ]
+                    },
+                    "A2": {
+                        "Friday": [
                             {
                                 "room": "CALL-2 (A-214)",
                                 "time": "02:30-05:15",
@@ -5018,30 +5050,6 @@
                                 "exam": false
                             }
                         ]
-                    },
-                    "B": {
-                        "Friday": [
-                            {
-                                "room": "IT Lab 1 (D-210)",
-                                "time": "10:00-12:45",
-                                "rescheduled": false,
-                                "is_elective": false,
-                                "elective_group": null,
-                                "exam": false
-                            }
-                        ]
-                    },
-                    "D": {
-                        "Friday": [
-                            {
-                                "room": "Rawal 1 (C-509)",
-                                "time": "02:30-05:15",
-                                "rescheduled": false,
-                                "is_elective": false,
-                                "elective_group": null,
-                                "exam": false
-                            }
-                        ]
                     }
                 },
                 "IICT Lab": {
@@ -5069,18 +5077,6 @@
                     },
                     "C": {
                         "Thursday": [
-                            {
-                                "room": "IT Lab 3 (D-213)",
-                                "time": "08:30-11:15",
-                                "rescheduled": false,
-                                "is_elective": false,
-                                "elective_group": null,
-                                "exam": false
-                            }
-                        ]
-                    },
-                    "A": {
-                        "Friday": [
                             {
                                 "room": "IT Lab 3 (D-213)",
                                 "time": "08:30-11:15",
@@ -5265,6 +5261,16 @@
                                 "room": "C-401",
                                 "time": "02:30-03:25",
                                 "rescheduled": false,
+                                "is_elective": false,
+                                "elective_group": null,
+                                "exam": false
+                            }
+                        ],
+                        "Friday": [
+                            {
+                                "room": "D-313",
+                                "time": "12:00-01:00",
+                                "rescheduled": true,
                                 "is_elective": false,
                                 "elective_group": null,
                                 "exam": false
@@ -6484,6 +6490,38 @@
                             }
                         ]
                     },
+                    "H": {
+                        "Tuesday (Dead Week)": [
+                            {
+                                "room": "C-301",
+                                "time": "02:30-03:50",
+                                "rescheduled": false,
+                                "is_elective": false,
+                                "elective_group": null,
+                                "exam": false
+                            }
+                        ],
+                        "Wednesday": [
+                            {
+                                "room": "C-402",
+                                "time": "02:30-04:20",
+                                "rescheduled": false,
+                                "is_elective": false,
+                                "elective_group": null,
+                                "exam": false
+                            }
+                        ],
+                        "Saturday (Sep. 05, 2026)": [
+                            {
+                                "room": "D-404",
+                                "time": "09:30-11:20",
+                                "rescheduled": false,
+                                "is_elective": false,
+                                "elective_group": null,
+                                "exam": false
+                            }
+                        ]
+                    },
                     "J": {
                         "Wednesday": [
                             {
@@ -6506,28 +6544,6 @@
                             },
                             {
                                 "room": "C-401",
-                                "time": "09:30-11:20",
-                                "rescheduled": false,
-                                "is_elective": false,
-                                "elective_group": null,
-                                "exam": false
-                            }
-                        ]
-                    },
-                    "H": {
-                        "Wednesday": [
-                            {
-                                "room": "C-402",
-                                "time": "02:30-04:20",
-                                "rescheduled": false,
-                                "is_elective": false,
-                                "elective_group": null,
-                                "exam": false
-                            }
-                        ],
-                        "Saturday (Sep. 05, 2026)": [
-                            {
-                                "room": "D-404",
                                 "time": "09:30-11:20",
                                 "rescheduled": false,
                                 "is_elective": false,
@@ -6883,11 +6899,11 @@
                         ]
                     }
                 },
-                "FSM Lab": {
+                "S/w Const Lab": {
                     "A": {
                         "Friday": [
                             {
-                                "room": "CALL-2 (A-214)",
+                                "room": "Margala 3 (C-211)",
                                 "time": "08:30-11:15",
                                 "rescheduled": false,
                                 "is_elective": true,
@@ -7103,19 +7119,7 @@
                     "A": {
                         "Friday": [
                             {
-                                "room": "C-Rawal 4 (C-512)",
-                                "time": "10:00-12:45",
-                                "rescheduled": false,
-                                "is_elective": false,
-                                "elective_group": null,
-                                "exam": false
-                            }
-                        ]
-                    },
-                    "D": {
-                        "Friday": [
-                            {
-                                "room": "C-Rawal 4 (C-512)",
+                                "room": "Completed",
                                 "time": "02:30-05:15",
                                 "rescheduled": false,
                                 "is_elective": false,
@@ -8211,7 +8215,7 @@
                             {
                                 "room": "C-302",
                                 "time": "08:30-09:50",
-                                "rescheduled": true,
+                                "rescheduled": false,
                                 "is_elective": false,
                                 "elective_group": null,
                                 "exam": false
@@ -8489,7 +8493,7 @@
                             {
                                 "room": "C-304",
                                 "time": "11:30-01:15",
-                                "rescheduled": true,
+                                "rescheduled": false,
                                 "is_elective": false,
                                 "elective_group": null,
                                 "exam": false
@@ -8574,6 +8578,16 @@
                                 "elective_group": null,
                                 "exam": false
                             }
+                        ],
+                        "Friday": [
+                            {
+                                "room": "Rawal 1 (C-509)",
+                                "time": "08:30-11:15",
+                                "rescheduled": false,
+                                "is_elective": false,
+                                "elective_group": null,
+                                "exam": false
+                            }
                         ]
                     },
                     "C": {
@@ -8582,16 +8596,6 @@
                                 "room": "IT Lab 3 (D-213)",
                                 "time": "02:30-05:15",
                                 "rescheduled": false,
-                                "is_elective": false,
-                                "elective_group": null,
-                                "exam": false
-                            }
-                        ],
-                        "Friday": [
-                            {
-                                "room": "IT Lab 2 (D-211)",
-                                "time": "02:30-05:15",
-                                "rescheduled": true,
                                 "is_elective": false,
                                 "elective_group": null,
                                 "exam": false
@@ -8666,20 +8670,6 @@
                             }
                         ]
                     }
-                },
-                "FSM Lab": {
-                    "A": {
-                        "Friday": [
-                            {
-                                "room": "CALL-1 (A-213)",
-                                "time": "08:30-11:15",
-                                "rescheduled": false,
-                                "is_elective": true,
-                                "elective_group": null,
-                                "exam": false
-                            }
-                        ]
-                    }
                 }
             },
             "repeat": {}
@@ -8720,6 +8710,20 @@
                             }
                         ]
                     }
+                },
+                "OOP Lab": {
+                    "A": {
+                        "Friday": [
+                            {
+                                "room": "C-Rawal 4 (C-512)",
+                                "time": "10:00-12:45",
+                                "rescheduled": false,
+                                "is_elective": false,
+                                "elective_group": null,
+                                "exam": false
+                            }
+                        ]
+                    }
                 }
             }
         },
@@ -8741,7 +8745,7 @@
                             {
                                 "room": "C-305",
                                 "time": "10:00-11:20",
-                                "rescheduled": true,
+                                "rescheduled": false,
                                 "is_elective": false,
                                 "elective_group": null,
                                 "exam": false
@@ -8835,6 +8839,16 @@
                                 "exam": false
                             }
                         ],
+                        "Tuesday (Dead Week)": [
+                            {
+                                "room": "C-301",
+                                "time": "03:55-05:15",
+                                "rescheduled": false,
+                                "is_elective": false,
+                                "elective_group": null,
+                                "exam": false
+                            }
+                        ],
                         "Saturday (Nov.14,2026)": [
                             {
                                 "room": "D-314",
@@ -8898,7 +8912,7 @@
                             {
                                 "room": "IT Lab 1 (D-210)",
                                 "time": "08:30-11:15",
-                                "rescheduled": true,
+                                "rescheduled": false,
                                 "is_elective": false,
                                 "elective_group": null,
                                 "exam": false
@@ -9223,6 +9237,20 @@
                             {
                                 "room": "D-503",
                                 "time": "10:00-11:20",
+                                "rescheduled": false,
+                                "is_elective": false,
+                                "elective_group": null,
+                                "exam": false
+                            }
+                        ]
+                    }
+                },
+                "IICT Lab": {
+                    "E": {
+                        "Friday": [
+                            {
+                                "room": "IT Lab 2 (D-211)",
+                                "time": "10:00-12:45",
                                 "rescheduled": false,
                                 "is_elective": false,
                                 "elective_group": null,
@@ -10374,6 +10402,38 @@
                             }
                         ]
                     },
+                    "E": {
+                        "Monday (Dead Week)": [
+                            {
+                                "room": "- Optional",
+                                "time": "01:00-02:20",
+                                "rescheduled": false,
+                                "is_elective": false,
+                                "elective_group": null,
+                                "exam": false
+                            }
+                        ],
+                        "Tuesday": [
+                            {
+                                "room": "C-404",
+                                "time": "11:30-12:50",
+                                "rescheduled": false,
+                                "is_elective": false,
+                                "elective_group": null,
+                                "exam": false
+                            }
+                        ],
+                        "Thursday": [
+                            {
+                                "room": "C-404",
+                                "time": "11:30-12:50",
+                                "rescheduled": false,
+                                "is_elective": false,
+                                "elective_group": null,
+                                "exam": false
+                            }
+                        ]
+                    },
                     "F": {
                         "Tuesday": [
                             {
@@ -10411,28 +10471,6 @@
                             {
                                 "room": "C-404",
                                 "time": "10:00-11:20",
-                                "rescheduled": false,
-                                "is_elective": false,
-                                "elective_group": null,
-                                "exam": false
-                            }
-                        ]
-                    },
-                    "E": {
-                        "Tuesday": [
-                            {
-                                "room": "C-404",
-                                "time": "11:30-12:50",
-                                "rescheduled": false,
-                                "is_elective": false,
-                                "elective_group": null,
-                                "exam": false
-                            }
-                        ],
-                        "Thursday": [
-                            {
-                                "room": "C-404",
-                                "time": "11:30-12:50",
                                 "rescheduled": false,
                                 "is_elective": false,
                                 "elective_group": null,
@@ -11027,20 +11065,6 @@
                             {
                                 "room": "C-402",
                                 "time": "03:55-05:15",
-                                "rescheduled": false,
-                                "is_elective": false,
-                                "elective_group": null,
-                                "exam": false
-                            }
-                        ]
-                    }
-                },
-                "COAL Lab": {
-                    "A": {
-                        "Friday": [
-                            {
-                                "room": "Rawal 1 (C-509)",
-                                "time": "08:30-11:15",
                                 "rescheduled": false,
                                 "is_elective": false,
                                 "elective_group": null,
@@ -12176,13 +12200,13 @@
                         ]
                     }
                 },
-                "OOP Lab": {
-                    "A": {
+                "COAL Lab": {
+                    "C": {
                         "Friday": [
                             {
-                                "room": "Completed",
+                                "room": "IT Lab 2 (D-211)",
                                 "time": "02:30-05:15",
-                                "rescheduled": false,
+                                "rescheduled": true,
                                 "is_elective": false,
                                 "elective_group": null,
                                 "exam": false
@@ -13284,6 +13308,16 @@
                                 "exam": false
                             }
                         ],
+                        "Tuesday (Dead Week)": [
+                            {
+                                "room": "C-308",
+                                "time": "08:30-09:50",
+                                "rescheduled": false,
+                                "is_elective": false,
+                                "elective_group": null,
+                                "exam": false
+                            }
+                        ],
                         "Wednesday": [
                             {
                                 "room": "C-301",
@@ -13402,6 +13436,14 @@
                                 "exam": false
                             },
                             {
+                                "room": "C-304",
+                                "time": "11:30-12:50",
+                                "rescheduled": false,
+                                "is_elective": false,
+                                "elective_group": null,
+                                "exam": false
+                            },
+                            {
                                 "room": "D-306",
                                 "time": "02:30-03:50",
                                 "rescheduled": false,
@@ -13410,24 +13452,16 @@
                                 "exam": false
                             },
                             {
+                                "room": "D-306",
+                                "time": "03:55-05:15",
+                                "rescheduled": false,
+                                "is_elective": false,
+                                "elective_group": null,
+                                "exam": false
+                            },
+                            {
                                 "room": "D-314",
                                 "time": "10:00-11:20",
-                                "rescheduled": false,
-                                "is_elective": false,
-                                "elective_group": null,
-                                "exam": false
-                            },
-                            {
-                                "room": "D-314",
-                                "time": "11:30-12:50",
-                                "rescheduled": false,
-                                "is_elective": false,
-                                "elective_group": null,
-                                "exam": false
-                            },
-                            {
-                                "room": "D-314",
-                                "time": "03:55-05:15",
                                 "rescheduled": false,
                                 "is_elective": false,
                                 "elective_group": null,
@@ -13822,6 +13856,20 @@
                             }
                         ]
                     }
+                },
+                "Vulnerability Assesment Lab": {
+                    "A": {
+                        "Friday": [
+                            {
+                                "room": "Margala 3 (C-211)",
+                                "time": "02:30-05:15",
+                                "rescheduled": false,
+                                "is_elective": false,
+                                "elective_group": null,
+                                "exam": false
+                            }
+                        ]
+                    }
                 }
             }
         }
@@ -14154,11 +14202,11 @@
                         ]
                     }
                 },
-                "S/w Const Lab": {
+                "IICT Lab": {
                     "A": {
                         "Friday": [
                             {
-                                "room": "Margala 3 (C-211)",
+                                "room": "IT Lab 3 (D-213)",
                                 "time": "08:30-11:15",
                                 "rescheduled": false,
                                 "is_elective": false,
@@ -14168,11 +14216,25 @@
                         ]
                     }
                 },
-                "Vulnerability Assesment Lab": {
+                "PF Lab (CS All Sections) Session Lab": {
                     "A": {
                         "Friday": [
                             {
-                                "room": "Margala 3 (C-211)",
+                                "room": "IT Lab 3 (D-213)",
+                                "time": "11:30-02:15",
+                                "rescheduled": false,
+                                "is_elective": true,
+                                "elective_group": null,
+                                "exam": false
+                            }
+                        ]
+                    }
+                },
+                "COAL Lab (AI/DS/CS, 24) Lab": {
+                    "A": {
+                        "Friday": [
+                            {
+                                "room": "IT Lab 3 (D-213)",
                                 "time": "02:30-05:15",
                                 "rescheduled": false,
                                 "is_elective": true,
@@ -16227,9 +16289,17 @@
                         ],
                         "Monday (Dead Week)": [
                             {
-                                "room": "C-303",
-                                "time": "10:00-11:20",
-                                "rescheduled": true,
+                                "room": "C-301",
+                                "time": "01:00-02:20",
+                                "rescheduled": false,
+                                "is_elective": true,
+                                "elective_group": null,
+                                "exam": false
+                            },
+                            {
+                                "room": "C-301",
+                                "time": "02:30-03:50",
+                                "rescheduled": false,
                                 "is_elective": true,
                                 "elective_group": null,
                                 "exam": false
@@ -16457,14 +16527,14 @@
                         ]
                     }
                 },
-                "PF Lab": {
-                    "B": {
+                "Intro to DS Lab": {
+                    "A": {
                         "Friday": [
                             {
-                                "room": "Margala 4 (C-212",
+                                "room": "IT Lab 4-GPU (D-203)",
                                 "time": "02:30-05:15",
                                 "rescheduled": true,
-                                "is_elective": false,
+                                "is_elective": true,
                                 "elective_group": null,
                                 "exam": false
                             }
@@ -16625,6 +16695,13 @@
             {
                 "day": "Tuesday",
                 "sheetName": "Tuesday",
+                "date": "",
+                "isoDate": "2026-12-01",
+                "isMakeup": false
+            },
+            {
+                "day": "Tuesday",
+                "sheetName": "Tuesday (Dead Week)",
                 "date": "",
                 "isoDate": "2026-12-01",
                 "isMakeup": false
