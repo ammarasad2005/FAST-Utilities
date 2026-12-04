@@ -3,12 +3,12 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "prebuild": "ts-node scripts/run-exam-parser.ts",
     "build": "next build",
-    "dev": "ts-node scripts/run-exam-parser.ts && next dev",
+    "dev": "next dev",
     "start": "next start",
     "type-check": "tsc --noEmit",
     "lint": "next lint",
+    "parse-exams": "ts-node scripts/run-exam-parser.ts",
     "timetable:update": "python3 all_courses_schedule.py && mkdir -p public/data && cp timetable.json public/data/timetable.json",
     "events:scrape": "python3 scripts/scrape_slate.py",
     "events:filter": "python3 scripts/filter_events.py",
@@ -69,7 +69,7 @@
     "resend": "^6.12.3",
     "sonner": "^2.0.7",
     "tailwind-merge": "^3.6.0",
-    "tailwindcss-animate": "^1.0.7",
+    "tailwindcss-animate": "^1.0.0",
     "vaul": "^1.1.2",
     "xlsx": "^0.18.5",
     "zod": "^4.4.3"
