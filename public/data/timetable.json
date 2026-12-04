@@ -2253,21 +2253,21 @@
                                 "exam": false
                             }
                         ],
-                        "Saturday (Nov.14,2026)": [
-                            {
-                                "room": "C-604",
-                                "time": "10:00-11:20",
-                                "rescheduled": true,
-                                "is_elective": false,
-                                "elective_group": null,
-                                "exam": false
-                            }
-                        ],
                         "Saturday": [
                             {
                                 "room": "C-301",
                                 "time": "09:30-10:50",
                                 "rescheduled": false,
+                                "is_elective": false,
+                                "elective_group": null,
+                                "exam": false
+                            }
+                        ],
+                        "Saturday (Nov.14,2026)": [
+                            {
+                                "room": "C-604",
+                                "time": "10:00-11:20",
+                                "rescheduled": true,
                                 "is_elective": false,
                                 "elective_group": null,
                                 "exam": false
@@ -2683,21 +2683,21 @@
                         ]
                     },
                     "E": {
-                        "Saturday (Nov.14,2026)": [
-                            {
-                                "room": "C-602",
-                                "time": "11:30-02:15",
-                                "rescheduled": true,
-                                "is_elective": false,
-                                "elective_group": null,
-                                "exam": false
-                            }
-                        ],
                         "Saturday": [
                             {
                                 "room": "Rawal 1 (C-509)",
                                 "time": "02:30-05:15",
                                 "rescheduled": false,
+                                "is_elective": false,
+                                "elective_group": null,
+                                "exam": false
+                            }
+                        ],
+                        "Saturday (Nov.14,2026)": [
+                            {
+                                "room": "C-602",
+                                "time": "11:30-02:15",
+                                "rescheduled": true,
                                 "is_elective": false,
                                 "elective_group": null,
                                 "exam": false
@@ -3409,21 +3409,21 @@
                                 "exam": false
                             }
                         ],
-                        "Saturday (Nov.14,2026)": [
-                            {
-                                "room": "D-416",
-                                "time": "11:30-02:15",
-                                "rescheduled": true,
-                                "is_elective": false,
-                                "elective_group": null,
-                                "exam": false
-                            }
-                        ],
                         "Saturday": [
                             {
                                 "room": "IT Lab 4-GPU (D-203)",
                                 "time": "08:30-11:15",
                                 "rescheduled": false,
+                                "is_elective": false,
+                                "elective_group": null,
+                                "exam": false
+                            }
+                        ],
+                        "Saturday (Nov.14,2026)": [
+                            {
+                                "room": "D-416",
+                                "time": "11:30-02:15",
+                                "rescheduled": true,
                                 "is_elective": false,
                                 "elective_group": null,
                                 "exam": false
@@ -3898,11 +3898,11 @@
                         ]
                     },
                     "C": {
-                        "Saturday (Nov.14,2026)": [
+                        "Saturday": [
                             {
-                                "room": "D-402",
+                                "room": "Margala 1 (C-209)",
                                 "time": "08:30-11:15",
-                                "rescheduled": true,
+                                "rescheduled": false,
                                 "is_elective": false,
                                 "elective_group": null,
                                 "exam": false
@@ -3967,6 +3967,36 @@
                     }
                 },
                 "Seerah": {
+                    "C": {
+                        "Monday (Dead Week)": [
+                            {
+                                "room": "C-305",
+                                "time": "01:00-02:20",
+                                "rescheduled": false,
+                                "is_elective": false,
+                                "elective_group": null,
+                                "exam": false
+                            }
+                        ],
+                        "Thursday": [
+                            {
+                                "room": "D-313",
+                                "time": "03:55-05:15",
+                                "rescheduled": true,
+                                "is_elective": false,
+                                "elective_group": null,
+                                "exam": false
+                            },
+                            {
+                                "room": "D-403",
+                                "time": "10:30-11:25",
+                                "rescheduled": false,
+                                "is_elective": false,
+                                "elective_group": null,
+                                "exam": false
+                            }
+                        ]
+                    },
                     "A": {
                         "Monday (Dead Week)": [
                             {
@@ -4019,26 +4049,6 @@
                                 "elective_group": null,
                                 "exam": false,
                                 "cancelled": true
-                            }
-                        ]
-                    },
-                    "C": {
-                        "Thursday": [
-                            {
-                                "room": "D-313",
-                                "time": "03:55-05:15",
-                                "rescheduled": true,
-                                "is_elective": false,
-                                "elective_group": null,
-                                "exam": false
-                            },
-                            {
-                                "room": "D-403",
-                                "time": "10:30-11:25",
-                                "rescheduled": false,
-                                "is_elective": false,
-                                "elective_group": null,
-                                "exam": false
                             }
                         ]
                     }
@@ -8161,6 +8171,16 @@
                                 "exam": false
                             }
                         ],
+                        "Monday (Dead Week)": [
+                            {
+                                "room": "C-304",
+                                "time": "10:00-11:20",
+                                "rescheduled": false,
+                                "is_elective": false,
+                                "elective_group": null,
+                                "exam": false
+                            }
+                        ],
                         "Tuesday": [
                             {
                                 "room": "D-304",
@@ -8743,8 +8763,32 @@
                         ],
                         "Monday (Dead Week)": [
                             {
-                                "room": "C-305",
-                                "time": "10:00-11:20",
+                                "room": "C-307",
+                                "time": "11:30-12:50",
+                                "rescheduled": false,
+                                "is_elective": false,
+                                "elective_group": null,
+                                "exam": false
+                            },
+                            {
+                                "room": "C-307",
+                                "time": "01:00-02:20",
+                                "rescheduled": false,
+                                "is_elective": false,
+                                "elective_group": null,
+                                "exam": false
+                            },
+                            {
+                                "room": "C-307",
+                                "time": "02:30-03:50",
+                                "rescheduled": false,
+                                "is_elective": false,
+                                "elective_group": null,
+                                "exam": false
+                            },
+                            {
+                                "room": "C-307",
+                                "time": "03:55-05:15",
                                 "rescheduled": false,
                                 "is_elective": false,
                                 "elective_group": null,
@@ -8804,21 +8848,18 @@
                                 "exam": false
                             }
                         ],
-                        "Saturday (Nov.14,2026)": [
-                            {
-                                "room": "D-312",
-                                "time": "10:00-11:20",
-                                "rescheduled": false,
-                                "is_elective": false,
-                                "elective_group": null,
-                                "exam": false,
-                                "cancelled": true
-                            }
-                        ],
                         "Saturday": [
                             {
                                 "room": "C-303",
                                 "time": "08:30-09:50",
+                                "rescheduled": true,
+                                "is_elective": false,
+                                "elective_group": null,
+                                "exam": false
+                            },
+                            {
+                                "room": "C-303",
+                                "time": "10:00-11:20",
                                 "rescheduled": true,
                                 "is_elective": false,
                                 "elective_group": null,
@@ -13266,6 +13307,32 @@
                                 "exam": false
                             }
                         ],
+                        "Monday (Dead Week)": [
+                            {
+                                "room": "B-Digital",
+                                "time": "08:30-11:15",
+                                "rescheduled": false,
+                                "is_elective": false,
+                                "elective_group": null,
+                                "exam": false
+                            },
+                            {
+                                "room": "B-Digital",
+                                "time": "11:30-02:15",
+                                "rescheduled": false,
+                                "is_elective": false,
+                                "elective_group": null,
+                                "exam": false
+                            },
+                            {
+                                "room": "B-Digital",
+                                "time": "02:30-05:15",
+                                "rescheduled": false,
+                                "is_elective": false,
+                                "elective_group": null,
+                                "exam": false
+                            }
+                        ],
                         "Tuesday": [
                             {
                                 "room": "C-303",
@@ -13444,7 +13511,7 @@
                                 "exam": false
                             },
                             {
-                                "room": "D-306",
+                                "room": "D-305",
                                 "time": "02:30-03:50",
                                 "rescheduled": false,
                                 "is_elective": false,
@@ -13452,7 +13519,7 @@
                                 "exam": false
                             },
                             {
-                                "room": "D-306",
+                                "room": "D-305",
                                 "time": "03:55-05:15",
                                 "rescheduled": false,
                                 "is_elective": false,
@@ -13468,25 +13535,9 @@
                                 "exam": false
                             }
                         ],
-                        "Saturday (Nov.14,2026)": [
+                        "Saturday": [
                             {
-                                "room": "C-404",
-                                "time": "11:30-12:50",
-                                "rescheduled": false,
-                                "is_elective": false,
-                                "elective_group": null,
-                                "exam": false
-                            },
-                            {
-                                "room": "D-303",
-                                "time": "01:00-02:20",
-                                "rescheduled": false,
-                                "is_elective": false,
-                                "elective_group": null,
-                                "exam": false
-                            },
-                            {
-                                "room": "D-314",
+                                "room": "C-302",
                                 "time": "08:30-09:50",
                                 "rescheduled": false,
                                 "is_elective": false,
@@ -13494,8 +13545,26 @@
                                 "exam": false
                             },
                             {
-                                "room": "D-413",
+                                "room": "C-302",
                                 "time": "10:00-11:20",
+                                "rescheduled": false,
+                                "is_elective": false,
+                                "elective_group": null,
+                                "exam": false
+                            },
+                            {
+                                "room": "C-302",
+                                "time": "11:30-12:50",
+                                "rescheduled": false,
+                                "is_elective": false,
+                                "elective_group": null,
+                                "exam": false
+                            }
+                        ],
+                        "Saturday (Nov.14,2026)": [
+                            {
+                                "room": "D-303",
+                                "time": "01:00-02:20",
                                 "rescheduled": false,
                                 "is_elective": false,
                                 "elective_group": null,
@@ -16729,17 +16798,17 @@
             },
             {
                 "day": "Saturday",
-                "sheetName": "Saturday (Nov.14,2026)",
-                "date": "14 Nov",
-                "isoDate": "2026-11-14",
-                "isMakeup": true
-            },
-            {
-                "day": "Saturday",
                 "sheetName": "Saturday",
                 "date": "",
                 "isoDate": "2026-12-05",
                 "isMakeup": false
+            },
+            {
+                "day": "Saturday",
+                "sheetName": "Saturday (Nov.14,2026)",
+                "date": "14 Nov",
+                "isoDate": "2026-11-14",
+                "isMakeup": true
             },
             {
                 "day": "Saturday",
