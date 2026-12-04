@@ -6,7 +6,9 @@ const nextConfig = {
     {
       source: '/data/:path*',
       headers: [
-        { key: 'Cache-Control', value: 'public, max-age=3600, stale-while-revalidate=86400' },
+        // Short TTL (60s) + stale-while-revalidate so schedule updates
+        // propagate to the edge quickly without sacrificing cache hits.
+        { key: 'Cache-Control', value: 'public, max-age=60, stale-while-revalidate=300' },
       ],
     },
   ],
