@@ -3964,6 +3964,18 @@
                                 "exam": false
                             }
                         ]
+                    },
+                    "C": {
+                        "Saturday": [
+                            {
+                                "room": "IT Lab 4-GPU (D-203)",
+                                "time": "11:30-02:15",
+                                "rescheduled": true,
+                                "is_elective": false,
+                                "elective_group": null,
+                                "exam": false
+                            }
+                        ]
                     }
                 },
                 "Seerah": {
