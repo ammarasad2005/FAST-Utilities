@@ -10649,29 +10649,17 @@
                             }
                         ]
                     },
-                    "A": {
-                        "Tuesday": [
+                    "D": {
+                        "Monday (Dead Week)": [
                             {
-                                "room": "C-403",
-                                "time": "10:00-11:20",
-                                "rescheduled": false,
+                                "room": "C-309",
+                                "time": "12:00-02:00",
+                                "rescheduled": true,
                                 "is_elective": false,
                                 "elective_group": null,
                                 "exam": false
                             }
                         ],
-                        "Thursday": [
-                            {
-                                "room": "C-405",
-                                "time": "10:00-11:20",
-                                "rescheduled": false,
-                                "is_elective": false,
-                                "elective_group": null,
-                                "exam": false
-                            }
-                        ]
-                    },
-                    "D": {
                         "Tuesday": [
                             {
                                 "room": "C-405",
@@ -10704,6 +10692,16 @@
                         ]
                     },
                     "C": {
+                        "Monday (Dead Week)": [
+                            {
+                                "room": "C-309",
+                                "time": "02:00-04:00",
+                                "rescheduled": true,
+                                "is_elective": false,
+                                "elective_group": null,
+                                "exam": false
+                            }
+                        ],
                         "Tuesday": [
                             {
                                 "room": "C-405",
@@ -10727,6 +10725,28 @@
                                 "room": "C-403",
                                 "time": "02:30-03:50",
                                 "rescheduled": true,
+                                "is_elective": false,
+                                "elective_group": null,
+                                "exam": false
+                            }
+                        ]
+                    },
+                    "A": {
+                        "Tuesday": [
+                            {
+                                "room": "C-403",
+                                "time": "10:00-11:20",
+                                "rescheduled": false,
+                                "is_elective": false,
+                                "elective_group": null,
+                                "exam": false
+                            }
+                        ],
+                        "Thursday": [
+                            {
+                                "room": "C-405",
+                                "time": "10:00-11:20",
+                                "rescheduled": false,
                                 "is_elective": false,
                                 "elective_group": null,
                                 "exam": false
