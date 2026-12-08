@@ -6533,6 +6533,16 @@
                                 "exam": false
                             }
                         ],
+                        "Wednesday (Dead Week)": [
+                            {
+                                "room": "C-301",
+                                "time": "02:30-03:50",
+                                "rescheduled": false,
+                                "is_elective": false,
+                                "elective_group": null,
+                                "exam": false
+                            }
+                        ],
                         "Saturday (Sep. 05, 2026)": [
                             {
                                 "room": "D-404",
@@ -8893,6 +8903,16 @@
                             }
                         ],
                         "Tuesday (Dead Week)": [
+                            {
+                                "room": "C-301",
+                                "time": "03:55-05:15",
+                                "rescheduled": false,
+                                "is_elective": false,
+                                "elective_group": null,
+                                "exam": false
+                            }
+                        ],
+                        "Wednesday (Dead Week)": [
                             {
                                 "room": "C-301",
                                 "time": "03:55-05:15",
@@ -16810,6 +16830,13 @@
             {
                 "day": "Wednesday",
                 "sheetName": "Wednesday",
+                "date": "",
+                "isoDate": "2026-12-09",
+                "isMakeup": false
+            },
+            {
+                "day": "Wednesday",
+                "sheetName": "Wednesday (Dead Week)",
                 "date": "",
                 "isoDate": "2026-12-09",
                 "isMakeup": false
