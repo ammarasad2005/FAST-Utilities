@@ -192,26 +192,6 @@
   {
     "date": "16/12/2026",
     "day": "Wednesday",
-    "time": "01:00 to 04:00 PM",
-    "courseCode": "DS3003",
-    "courseName": "Data Warehousing and Business Intellligence",
-    "batch": "2023",
-    "department": "DS",
-    "school": "FSC"
-  },
-  {
-    "date": "16/12/2026",
-    "day": "Wednesday",
-    "time": "01:00 to 04:00 PM",
-    "courseCode": "DS3004",
-    "courseName": "Data Warehousing and Business Intellligence",
-    "batch": "2024",
-    "department": "DS",
-    "school": "FSC"
-  },
-  {
-    "date": "16/12/2026",
-    "day": "Wednesday",
     "time": "9:00 to 12:00 PM",
     "courseCode": "CY3002",
     "courseName": "Vulnerability Assessment and Reverse Engg",
@@ -223,6 +203,26 @@
     "date": "17/12/2026",
     "day": "Thursday",
     "time": "9:00 to 12:00 PM",
+    "courseCode": "CS3001",
+    "courseName": "Computer Networks",
+    "batch": "2024",
+    "department": "CS",
+    "school": "FSC"
+  },
+  {
+    "date": "17/12/2026",
+    "day": "Thursday",
+    "time": "9:00 to 12:00 PM",
+    "courseCode": "CS3001",
+    "courseName": "Computer Networks",
+    "batch": "2024",
+    "department": "AI",
+    "school": "FSC"
+  },
+  {
+    "date": "17/12/2026",
+    "day": "Thursday",
+    "time": "01:00 to 04:00 PM",
     "courseCode": "MT1003",
     "courseName": "Calculus and Analytical Geometry",
     "batch": "2026",
@@ -232,7 +232,7 @@
   {
     "date": "17/12/2026",
     "day": "Thursday",
-    "time": "9:00 to 12:00 PM",
+    "time": "01:00 to 04:00 PM",
     "courseCode": "MT1003",
     "courseName": "Calculus and Analytical Geometry",
     "batch": "2026",
@@ -242,7 +242,7 @@
   {
     "date": "17/12/2026",
     "day": "Thursday",
-    "time": "9:00 to 12:00 PM",
+    "time": "01:00 to 04:00 PM",
     "courseCode": "MT1003",
     "courseName": "Calculus and Analytical Geometry",
     "batch": "2026",
@@ -252,7 +252,7 @@
   {
     "date": "17/12/2026",
     "day": "Thursday",
-    "time": "9:00 to 12:00 PM",
+    "time": "01:00 to 04:00 PM",
     "courseCode": "MT1003",
     "courseName": "Calculus and Analytical Geometry",
     "batch": "2026",
@@ -262,7 +262,7 @@
   {
     "date": "17/12/2026",
     "day": "Thursday",
-    "time": "9:00 to 12:00 PM",
+    "time": "01:00 to 04:00 PM",
     "courseCode": "MT1003",
     "courseName": "Calculus and Analytical Geometry",
     "batch": "2026",
@@ -272,27 +272,7 @@
   {
     "date": "17/12/2026",
     "day": "Thursday",
-    "time": "01:00 to 04:00 PM",
-    "courseCode": "CS3001",
-    "courseName": "Computer Networks",
-    "batch": "2024",
-    "department": "CS",
-    "school": "FSC"
-  },
-  {
-    "date": "17/12/2026",
-    "day": "Thursday",
-    "time": "01:00 to 04:00 PM",
-    "courseCode": "CS3001",
-    "courseName": "Computer Networks",
-    "batch": "2024",
-    "department": "AI",
-    "school": "FSC"
-  },
-  {
-    "date": "17/12/2026",
-    "day": "Thursday",
-    "time": "01:00 to 04:00 PM",
+    "time": "9:00 to 12:00 PM",
     "courseCode": "CS3001",
     "courseName": "Computer Networks",
     "batch": "2023",
@@ -323,16 +303,6 @@
     "date": "18/12/2026",
     "day": "Friday",
     "time": "9:00 to 12:00 PM",
-    "courseCode": "EE1005",
-    "courseName": "Digital Logic Design",
-    "batch": "2025",
-    "department": "CS",
-    "school": "FSC"
-  },
-  {
-    "date": "18/12/2026",
-    "day": "Friday",
-    "time": "01:00 to 04:00 PM",
     "courseCode": "CS4001",
     "courseName": "Professional Practices in IT",
     "batch": "2023",
@@ -342,7 +312,7 @@
   {
     "date": "18/12/2026",
     "day": "Friday",
-    "time": "01:00 to 04:00 PM",
+    "time": "9:00 to 12:00 PM",
     "courseCode": "CS4001",
     "courseName": "Professional Practices in IT",
     "batch": "2023",
@@ -352,7 +322,7 @@
   {
     "date": "18/12/2026",
     "day": "Friday",
-    "time": "01:00 to 04:00 PM",
+    "time": "9:00 to 12:00 PM",
     "courseCode": "CS4001",
     "courseName": "Professional Practices in IT",
     "batch": "2023",
@@ -362,7 +332,7 @@
   {
     "date": "18/12/2026",
     "day": "Friday",
-    "time": "01:00 to 04:00 PM",
+    "time": "9:00 to 12:00 PM",
     "courseCode": "CS4001",
     "courseName": "Professional Practices in IT",
     "batch": "2022",
@@ -372,9 +342,9 @@
   {
     "date": "19/12/2026",
     "day": "Saturday",
-    "time": "9:00 to 12:00 PM",
-    "courseCode": "SS1021/SS1022",
-    "courseName": "Understanding of Holy Quran I/Introduction to Major World Religions I & II",
+    "time": "9:00 AM to 10:30 AM",
+    "courseCode": "SS1021",
+    "courseName": "Understanding of Holy Quran I/Introduction to Major World Religions I",
     "batch": "2025",
     "department": "CS",
     "school": "FSC"
@@ -382,9 +352,9 @@
   {
     "date": "19/12/2026",
     "day": "Saturday",
-    "time": "9:00 to 12:00 PM",
-    "courseCode": "SS1021/SS1022",
-    "courseName": "Understanding of Holy Quran I/Introduction to Major World Religions I & II",
+    "time": "9:00 AM to 10:30 AM",
+    "courseCode": "SS1021",
+    "courseName": "Understanding of Holy Quran I/Introduction to Major World Religions I",
     "batch": "2025",
     "department": "DS",
     "school": "FSC"
@@ -392,9 +362,29 @@
   {
     "date": "19/12/2026",
     "day": "Saturday",
-    "time": "9:00 to 12:00 PM",
-    "courseCode": "SS1021/SS1022",
-    "courseName": "Understanding of Holy Quran I/Introduction to Major World Religions I & II",
+    "time": "1:00 PM to 2:30 PM",
+    "courseCode": "SS1022",
+    "courseName": "Understanding of Holy Quran I/Introduction to Major World Religions II",
+    "batch": "2025",
+    "department": "CS",
+    "school": "FSC"
+  },
+  {
+    "date": "19/12/2026",
+    "day": "Saturday",
+    "time": "1:00 PM to 2:30 PM",
+    "courseCode": "SS1022",
+    "courseName": "Understanding of Holy Quran I/Introduction to Major World Religions II",
+    "batch": "2025",
+    "department": "DS",
+    "school": "FSC"
+  },
+  {
+    "date": "19/12/2026",
+    "day": "Saturday",
+    "time": "1:00 PM to 2:30 PM",
+    "courseCode": "SS1022",
+    "courseName": "Understanding of Holy Quran I/Introduction to Major World Religions II",
     "batch": "2025",
     "department": "AI",
     "school": "FSC"
@@ -402,9 +392,9 @@
   {
     "date": "19/12/2026",
     "day": "Saturday",
-    "time": "9:00 to 12:00 PM",
-    "courseCode": "SS1021/SS1022",
-    "courseName": "Understanding of Holy Quran I/Introduction to Major World Religions I & II",
+    "time": "1:00 PM to 2:30 PM",
+    "courseCode": "SS1022",
+    "courseName": "Understanding of Holy Quran I/Introduction to Major World Religions II",
     "batch": "2025",
     "department": "CY",
     "school": "FSC"
@@ -412,9 +402,9 @@
   {
     "date": "19/12/2026",
     "day": "Saturday",
-    "time": "9:00 to 12:00 PM",
-    "courseCode": "SS1021/SS1022",
-    "courseName": "Understanding of Holy Quran I/Introduction to Major World Religions I & II",
+    "time": "1:00 PM to 2:30 PM",
+    "courseCode": "SS1022",
+    "courseName": "Understanding of Holy Quran I/Introduction to Major World Religions II",
     "batch": "2025",
     "department": "SE",
     "school": "FSC"
@@ -422,27 +412,7 @@
   {
     "date": "19/12/2026",
     "day": "Saturday",
-    "time": "01:00 to 04:00 PM",
-    "courseCode": "CS4075",
-    "courseName": "Cloud Computing",
-    "batch": "2023",
-    "department": "CS",
-    "school": "FSC"
-  },
-  {
-    "date": "19/12/2026",
-    "day": "Saturday",
-    "time": "01:00 to 04:00 PM",
-    "courseCode": "CS4075",
-    "courseName": "Cloud Computing",
-    "batch": "2023",
-    "department": "CY",
-    "school": "FSC"
-  },
-  {
-    "date": "19/12/2026",
-    "day": "Saturday",
-    "time": "01:00 to 04:00 PM",
+    "time": "9:00 to 12:00 PM",
     "courseCode": "CS2009",
     "courseName": "Design and Analysis of Algorithms",
     "batch": "2024",
@@ -452,7 +422,7 @@
   {
     "date": "19/12/2026",
     "day": "Saturday",
-    "time": "01:00 to 04:00 PM",
+    "time": "9:00 to 12:00 PM",
     "courseCode": "CS2009",
     "courseName": "Design and Analysis of Algorithms",
     "batch": "2024",
@@ -462,7 +432,7 @@
   {
     "date": "19/12/2026",
     "day": "Saturday",
-    "time": "01:00 to 04:00 PM",
+    "time": "9:00 to 12:00 PM",
     "courseCode": "CS2009",
     "courseName": "Design and Analysis of Algorithms",
     "batch": "2024",
@@ -472,7 +442,7 @@
   {
     "date": "19/12/2026",
     "day": "Saturday",
-    "time": "01:00 to 04:00 PM",
+    "time": "9:00 to 12:00 PM",
     "courseCode": "CS2009",
     "courseName": "Design and Analysis of Algorithms",
     "batch": "2024",
@@ -617,6 +587,26 @@
     "courseName": "Technical and Business Writing",
     "batch": "2024",
     "department": "DS",
+    "school": "FSC"
+  },
+  {
+    "date": "22/12/2026",
+    "day": "Tuesday",
+    "time": "01:00 to 04:00 PM",
+    "courseCode": "CS4075",
+    "courseName": "Cloud Computing",
+    "batch": "2023",
+    "department": "CS",
+    "school": "FSC"
+  },
+  {
+    "date": "22/12/2026",
+    "day": "Tuesday",
+    "time": "01:00 to 04:00 PM",
+    "courseCode": "CS4075",
+    "courseName": "Cloud Computing",
+    "batch": "2023",
+    "department": "CY",
     "school": "FSC"
   },
   {
@@ -850,6 +840,36 @@
     "school": "FSC"
   },
   {
+    "date": "24/12/2026",
+    "day": "Thursday",
+    "time": "01:00 to 04:00 PM",
+    "courseCode": "DS3003",
+    "courseName": "Data Warehousing and Business Intellligence",
+    "batch": "2023",
+    "department": "DS",
+    "school": "FSC"
+  },
+  {
+    "date": "24/12/2026",
+    "day": "Thursday",
+    "time": "01:00 to 04:00 PM",
+    "courseCode": "DS3004",
+    "courseName": "Data Warehousing and Business Intellligence",
+    "batch": "2024",
+    "department": "DS",
+    "school": "FSC"
+  },
+  {
+    "date": "24/12/2026",
+    "day": "Thursday",
+    "time": "01:00 to 04:00 PM",
+    "courseCode": "CL3001",
+    "courseName": "(CS) Computer Networks - Lab",
+    "batch": "2024",
+    "department": "CS",
+    "school": "FSC"
+  },
+  {
     "date": "26/12/2026",
     "day": "Saturday",
     "time": "9:00 to 12:00 PM",
@@ -972,7 +992,7 @@
   {
     "date": "26/12/2026",
     "day": "Saturday",
-    "time": "9:00 to 12:00 PM",
+    "time": "01:00 to 04:00 PM",
     "courseCode": "EE3009",
     "courseName": "Computer Architecture",
     "batch": "2024",
@@ -1212,6 +1232,16 @@
   {
     "date": "30/12/2026",
     "day": "Wednesday",
+    "time": "9:00 to 12:00 PM",
+    "courseCode": "EE1005",
+    "courseName": "Digital Logic Design",
+    "batch": "2025",
+    "department": "CS",
+    "school": "FSC"
+  },
+  {
+    "date": "30/12/2026",
+    "day": "Wednesday",
     "time": "01:00 to 04:00 PM",
     "courseCode": "DS2003",
     "courseName": "Advanced Statistics",
@@ -1352,11 +1382,21 @@
   {
     "date": "01/01/2027",
     "day": "Friday",
-    "time": "01:00 to 04:00 PM",
+    "time": "1:30 to 4:30 PM",
     "courseCode": "CY2004",
     "courseName": "Cyber Security",
     "batch": "2025",
     "department": "CY",
+    "school": "FSC"
+  },
+  {
+    "date": "01/01/2027",
+    "day": "Friday",
+    "time": "1:30 to 4:30 PM",
+    "courseCode": "EL1005",
+    "courseName": "Digital Logic Design Lab",
+    "batch": "2025",
+    "department": "CS",
     "school": "FSC"
   },
   {
@@ -1427,6 +1467,16 @@
     "courseName": "Introduction to Data Science Lab",
     "batch": "2025",
     "department": "DS",
+    "school": "FSC"
+  },
+  {
+    "date": "02/01/2027",
+    "day": "Saturday",
+    "time": "9:00 to 12:00 PM",
+    "courseCode": "AL3002",
+    "courseName": "Machine Learning Lab",
+    "batch": "2024",
+    "department": "AI",
     "school": "FSC"
   },
   {
@@ -1512,17 +1562,7 @@
   {
     "date": "04/01/2027",
     "day": "Monday",
-    "time": "9:00 to 12:00 PM",
-    "courseCode": "AL3002",
-    "courseName": "Machine Learning Lab",
-    "batch": "2024",
-    "department": "AI",
-    "school": "FSC"
-  },
-  {
-    "date": "04/01/2027",
-    "day": "Monday",
-    "time": "9:00 to 12:00 PM",
+    "time": "01:00 to 04:00 PM",
     "courseCode": "DL3001",
     "courseName": "Data Analysis and Visualization - Lab",
     "batch": "2024",
@@ -1577,6 +1617,16 @@
     "courseName": "Data Structures - Lab",
     "batch": "2025",
     "department": "DS",
+    "school": "FSC"
+  },
+  {
+    "date": "05/01/2027",
+    "day": "Tuesday",
+    "time": "9:00 to 12:00 PM",
+    "courseCode": "EL2003",
+    "courseName": "(SE) Computer Organization and Assembly Language - Lab",
+    "batch": "2025",
+    "department": "SE",
     "school": "FSC"
   },
   {
@@ -1653,10 +1703,10 @@
     "date": "07/01/2027",
     "day": "Thursday",
     "time": "01:00 to 04:00 PM",
-    "courseCode": "CL3001",
-    "courseName": "(CS) Computer Networks - Lab",
+    "courseCode": "DL3004",
+    "courseName": "Data Warehousing and Business Intellligence - Lab",
     "batch": "2024",
-    "department": "CS",
+    "department": "DS",
     "school": "FSC"
   },
   {
@@ -1667,46 +1717,6 @@
     "courseName": "Programming for AI Lab",
     "batch": "2025",
     "department": "AI",
-    "school": "FSC"
-  },
-  {
-    "date": "07/01/2027",
-    "day": "Thursday",
-    "time": "01:00 to 04:00 PM",
-    "courseCode": "DL3004",
-    "courseName": "Data Warehousing and Business Intellligence - Lab",
-    "batch": "2024",
-    "department": "DS",
-    "school": "FSC"
-  },
-  {
-    "date": "08/01/2027",
-    "day": "Friday",
-    "time": "9:00 to 12:00 PM",
-    "courseCode": "EL1005",
-    "courseName": "Digital Logic Design Lab",
-    "batch": "2025",
-    "department": "CS",
-    "school": "FSC"
-  },
-  {
-    "date": "08/01/2027",
-    "day": "Friday",
-    "time": "01:00 to 04:00 PM",
-    "courseCode": "CL3001",
-    "courseName": "Computer Networks Lab",
-    "batch": "2024",
-    "department": "AI",
-    "school": "FSC"
-  },
-  {
-    "date": "08/01/2027",
-    "day": "Friday",
-    "time": "01:00 to 04:00 PM",
-    "courseCode": "CL3001",
-    "courseName": "Computer Networks Lab",
-    "batch": "2023",
-    "department": "DS",
     "school": "FSC"
   },
   {
@@ -1732,11 +1742,21 @@
   {
     "date": "08/01/2027",
     "day": "Friday",
-    "time": "01:00 to 04:00 PM",
-    "courseCode": "EL2003",
-    "courseName": "(SE) Computer Organization and Assembly Language - Lab",
-    "batch": "2025",
-    "department": "SE",
+    "time": "1:30 to 4:30 PM",
+    "courseCode": "CL3001",
+    "courseName": "Computer Networks Lab",
+    "batch": "2024",
+    "department": "AI",
+    "school": "FSC"
+  },
+  {
+    "date": "08/01/2027",
+    "day": "Friday",
+    "time": "1:30 to 4:30 PM",
+    "courseCode": "CL3001",
+    "courseName": "Computer Networks Lab",
+    "batch": "2023",
+    "department": "DS",
     "school": "FSC"
   },
   {
@@ -1823,36 +1843,6 @@
     "date": "15/12/2026",
     "day": "Tuesday",
     "time": "9:00 to 12:00 PM",
-    "courseCode": "SS2043",
-    "courseName": "Civics and Community Engagement",
-    "batch": "2025",
-    "department": "FT",
-    "school": "FSM"
-  },
-  {
-    "date": "15/12/2026",
-    "day": "Tuesday",
-    "time": "9:00 to 12:00 PM",
-    "courseCode": "SS2043",
-    "courseName": "Civics and Community Engagement",
-    "batch": "2025",
-    "department": "BBA",
-    "school": "FSM"
-  },
-  {
-    "date": "15/12/2026",
-    "day": "Tuesday",
-    "time": "1:00 to 4:00 PM",
-    "courseCode": "AF4005",
-    "courseName": "Audit and Assurance",
-    "batch": "2023",
-    "department": "AF",
-    "school": "FSM"
-  },
-  {
-    "date": "15/12/2026",
-    "day": "Tuesday",
-    "time": "9:00 to 12:00 PM",
     "courseCode": "SS1021/SS1022",
     "courseName": "Understanding of Holy Quran I/Introduction to Major World Religions I\tI",
     "batch": "2025",
@@ -1872,11 +1862,11 @@
   {
     "date": "15/12/2026",
     "day": "Tuesday",
-    "time": "9:00 to 12:00 PM",
-    "courseCode": "SS2042",
-    "courseName": "Community Service",
+    "time": "1:00 to 4:00 PM",
+    "courseCode": "AF4005",
+    "courseName": "Audit and Assurance",
     "batch": "2023",
-    "department": "BBA",
+    "department": "AF",
     "school": "FSM"
   },
   {
@@ -1923,46 +1913,6 @@
     "date": "17/12/2026",
     "day": "Thursday",
     "time": "9:00 to 12:00 PM",
-    "courseCode": "AF1003",
-    "courseName": "Introduction to Financial Accounting",
-    "batch": "2026",
-    "department": "AF",
-    "school": "FSM"
-  },
-  {
-    "date": "17/12/2026",
-    "day": "Thursday",
-    "time": "9:00 to 12:00 PM",
-    "courseCode": "AF1003",
-    "courseName": "Introduction to Financial Accounting",
-    "batch": "2026",
-    "department": "FT",
-    "school": "FSM"
-  },
-  {
-    "date": "17/12/2026",
-    "day": "Thursday",
-    "time": "9:00 to 12:00 PM",
-    "courseCode": "AF1003",
-    "courseName": "Introduction to Financial Accounting",
-    "batch": "2026",
-    "department": "BA",
-    "school": "FSM"
-  },
-  {
-    "date": "17/12/2026",
-    "day": "Thursday",
-    "time": "9:00 to 12:00 PM",
-    "courseCode": "AF1003",
-    "courseName": "Introduction to Financial Accounting",
-    "batch": "2026",
-    "department": "BBA",
-    "school": "FSM"
-  },
-  {
-    "date": "17/12/2026",
-    "day": "Thursday",
-    "time": "1:00 to 4:00 PM",
     "courseCode": "MG2012",
     "courseName": "Business Economics",
     "batch": "2025",
@@ -1972,7 +1922,7 @@
   {
     "date": "17/12/2026",
     "day": "Thursday",
-    "time": "1:00 to 4:00 PM",
+    "time": "9:00 to 12:00 PM",
     "courseCode": "MG2012",
     "courseName": "Business Economics",
     "batch": "2025",
@@ -1982,7 +1932,7 @@
   {
     "date": "17/12/2026",
     "day": "Thursday",
-    "time": "1:00 to 4:00 PM",
+    "time": "9:00 to 12:00 PM",
     "courseCode": "MG2012",
     "courseName": "Business Economics",
     "batch": "2025",
@@ -1992,7 +1942,7 @@
   {
     "date": "17/12/2026",
     "day": "Thursday",
-    "time": "1:00 to 4:00 PM",
+    "time": "9:00 to 12:00 PM",
     "courseCode": "MG2012",
     "courseName": "Business Economics",
     "batch": "2025",
@@ -2052,7 +2002,47 @@
   {
     "date": "18/12/2026",
     "day": "Friday",
-    "time": "1:00 to 4:00 PM",
+    "time": "1:30 to 4:30 PM",
+    "courseCode": "AF1003",
+    "courseName": "Introduction to Financial Accounting",
+    "batch": "2026",
+    "department": "AF",
+    "school": "FSM"
+  },
+  {
+    "date": "18/12/2026",
+    "day": "Friday",
+    "time": "1:30 to 4:30 PM",
+    "courseCode": "AF1003",
+    "courseName": "Introduction to Financial Accounting",
+    "batch": "2026",
+    "department": "FT",
+    "school": "FSM"
+  },
+  {
+    "date": "18/12/2026",
+    "day": "Friday",
+    "time": "1:30 to 4:30 PM",
+    "courseCode": "AF1003",
+    "courseName": "Introduction to Financial Accounting",
+    "batch": "2026",
+    "department": "BA",
+    "school": "FSM"
+  },
+  {
+    "date": "18/12/2026",
+    "day": "Friday",
+    "time": "1:30 to 4:30 PM",
+    "courseCode": "AF1003",
+    "courseName": "Introduction to Financial Accounting",
+    "batch": "2026",
+    "department": "BBA",
+    "school": "FSM"
+  },
+  {
+    "date": "18/12/2026",
+    "day": "Friday",
+    "time": "9:00 to 12:00 PM",
     "courseCode": "CY4053",
     "courseName": "Cybersecurity for FinTech",
     "batch": "2023",
@@ -2062,7 +2052,7 @@
   {
     "date": "18/12/2026",
     "day": "Friday",
-    "time": "1:00 to 4:00 PM",
+    "time": "1:30 to 4:30 PM",
     "courseCode": "MT1002",
     "courseName": "Business Math – I",
     "batch": "2025",
@@ -2143,6 +2133,16 @@
     "date": "21/12/2026",
     "day": "Monday",
     "time": "1:00 to 4:00 PM",
+    "courseCode": "MG3012",
+    "courseName": "Blockchain Technology for Business",
+    "batch": "2024",
+    "department": "FT",
+    "school": "FSM"
+  },
+  {
+    "date": "21/12/2026",
+    "day": "Monday",
+    "time": "1:00 to 4:00 PM",
     "courseCode": "BA3002",
     "courseName": "Business Data and Text Mining",
     "batch": "2023",
@@ -2160,16 +2160,6 @@
     "school": "FSM"
   },
   {
-    "date": "21/12/2026",
-    "day": "Monday",
-    "time": "9:00 to 12:00 PM",
-    "courseCode": "MG3012",
-    "courseName": "Blockchain Technology for Business",
-    "batch": "2024",
-    "department": "FT",
-    "school": "FSM"
-  },
-  {
     "date": "22/12/2026",
     "day": "Tuesday",
     "time": "9:00 to 12:00 PM",
@@ -2192,27 +2182,7 @@
   {
     "date": "22/12/2026",
     "day": "Tuesday",
-    "time": "9:00 to 12:00 PM",
-    "courseCode": "MG3004",
-    "courseName": "Human Resource Mgmt.",
-    "batch": "2024",
-    "department": "BA",
-    "school": "FSM"
-  },
-  {
-    "date": "22/12/2026",
-    "day": "Tuesday",
-    "time": "9:00 to 12:00 PM",
-    "courseCode": "MG3004",
-    "courseName": "Human Resource Mgmt.",
-    "batch": "2024",
-    "department": "BBA",
-    "school": "FSM"
-  },
-  {
-    "date": "22/12/2026",
-    "day": "Tuesday",
-    "time": "9:00 to 12:00 PM",
+    "time": "1:00 to 4:00 PM",
     "courseCode": "MG3002",
     "courseName": "Business Law",
     "batch": "2024",
@@ -2220,6 +2190,26 @@
     "school": "FSM"
   },
   {
+    "date": "22/12/2026",
+    "day": "Tuesday",
+    "time": "9:00 to 12:00 PM",
+    "courseCode": "MG3004",
+    "courseName": "Human Resource Mgmt.",
+    "batch": "2024",
+    "department": "BA",
+    "school": "FSM"
+  },
+  {
+    "date": "22/12/2026",
+    "day": "Tuesday",
+    "time": "9:00 to 12:00 PM",
+    "courseCode": "MG3004",
+    "courseName": "Human Resource Mgmt.",
+    "batch": "2024",
+    "department": "BBA",
+    "school": "FSM"
+  },
+  {
     "date": "23/12/2026",
     "day": "Wednesday",
     "time": "9:00 to 12:00 PM",
@@ -2267,16 +2257,6 @@
     "courseName": "Environmental Science and Sustainability for Business",
     "batch": "2025",
     "department": "BA",
-    "school": "FSM"
-  },
-  {
-    "date": "23/12/2026",
-    "day": "Wednesday",
-    "time": "9:00 to 12:00 PM",
-    "courseCode": "SS2018",
-    "courseName": "Sociology",
-    "batch": "2026",
-    "department": "BBA",
     "school": "FSM"
   },
   {
@@ -2295,7 +2275,7 @@
     "time": "9:00 to 12:00 PM",
     "courseCode": "SS2018",
     "courseName": "Sociology",
-    "batch": "2024",
+    "batch": "2026",
     "department": "BBA",
     "school": "FSM"
   },
@@ -2312,6 +2292,16 @@
   {
     "date": "23/12/2026",
     "day": "Wednesday",
+    "time": "9:00 to 12:00 PM",
+    "courseCode": "SS2018",
+    "courseName": "Sociology",
+    "batch": "2024",
+    "department": "BBA",
+    "school": "FSM"
+  },
+  {
+    "date": "23/12/2026",
+    "day": "Wednesday",
     "time": "1:00 to 4:00 PM",
     "courseCode": "BA4006",
     "courseName": "Contextual Marketing and Product Analytics",
@@ -2320,18 +2310,8 @@
     "school": "FSM"
   },
   {
-    "date": "24/12/2026",
-    "day": "Thursday",
-    "time": "9:00 to 12:00 PM",
-    "courseCode": "MG2001",
-    "courseName": "Organizational Behaviour",
-    "batch": "2025",
-    "department": "BBA",
-    "school": "FSM"
-  },
-  {
-    "date": "24/12/2026",
-    "day": "Thursday",
+    "date": "23/12/2026",
+    "day": "Wednesday",
     "time": "1:00 to 4:00 PM",
     "courseCode": "SS2006",
     "courseName": "Macro Economics",
@@ -2342,11 +2322,21 @@
   {
     "date": "24/12/2026",
     "day": "Thursday",
-    "time": "1:00 to 4:00 PM",
-    "courseCode": "AF2005",
-    "courseName": "Cost and Management Accounting",
-    "batch": "2024",
-    "department": "AF",
+    "time": "9:00 to 12:00 PM",
+    "courseCode": "MT2004",
+    "courseName": "Business Math – II",
+    "batch": "2025",
+    "department": "FT",
+    "school": "FSM"
+  },
+  {
+    "date": "24/12/2026",
+    "day": "Thursday",
+    "time": "9:00 to 12:00 PM",
+    "courseCode": "MG1004",
+    "courseName": "Business Calculus II",
+    "batch": "2023",
+    "department": "FT",
     "school": "FSM"
   },
   {
@@ -2366,6 +2356,16 @@
     "courseCode": "MG4521",
     "courseName": "Digital Marketing",
     "batch": "2023",
+    "department": "BBA",
+    "school": "FSM"
+  },
+  {
+    "date": "24/12/2026",
+    "day": "Thursday",
+    "time": "9:00 to 12:00 PM",
+    "courseCode": "MG2001",
+    "courseName": "Organizational Behaviour",
+    "batch": "2025",
     "department": "BBA",
     "school": "FSM"
   },
@@ -2422,16 +2422,6 @@
   {
     "date": "26/12/2026",
     "day": "Saturday",
-    "time": "9:00 to 12:00 PM",
-    "courseCode": "SS2019",
-    "courseName": "Psychology",
-    "batch": "2026",
-    "department": "AF",
-    "school": "FSM"
-  },
-  {
-    "date": "26/12/2026",
-    "day": "Saturday",
     "time": "1:00 to 4:00 PM",
     "courseCode": "MG4523",
     "courseName": "Conflict Resolution and Negotiation Skills",
@@ -2442,7 +2432,17 @@
   {
     "date": "26/12/2026",
     "day": "Saturday",
-    "time": "9:00 to 12:00 PM",
+    "time": "1:00 to 4:00 PM",
+    "courseCode": "SS2019",
+    "courseName": "Psychology",
+    "batch": "2026",
+    "department": "AF",
+    "school": "FSM"
+  },
+  {
+    "date": "26/12/2026",
+    "day": "Saturday",
+    "time": "1:00 to 4:00 PM",
     "courseCode": "SS2019",
     "courseName": "Psychology",
     "batch": "2025",
@@ -2452,40 +2452,10 @@
   {
     "date": "26/12/2026",
     "day": "Saturday",
-    "time": "9:00 to 12:00 PM",
+    "time": "1:00 to 4:00 PM",
     "courseCode": "SS2019",
     "courseName": "Psychology",
     "batch": "2024",
-    "department": "FT",
-    "school": "FSM"
-  },
-  {
-    "date": "28/12/2026",
-    "day": "Monday",
-    "time": "9:00 to 12:00 PM",
-    "courseCode": "MT2004",
-    "courseName": "Business Math – II",
-    "batch": "2025",
-    "department": "FT",
-    "school": "FSM"
-  },
-  {
-    "date": "28/12/2026",
-    "day": "Monday",
-    "time": "1:00 to 4:00 PM",
-    "courseCode": "BA4007",
-    "courseName": "Empowering Organizations with Analytics and Data Visualization",
-    "batch": "2023",
-    "department": "BA",
-    "school": "FSM"
-  },
-  {
-    "date": "28/12/2026",
-    "day": "Monday",
-    "time": "9:00 to 12:00 PM",
-    "courseCode": "MG1004",
-    "courseName": "Business Calculus II",
-    "batch": "2023",
     "department": "FT",
     "school": "FSM"
   },
@@ -2497,6 +2467,36 @@
     "courseName": "Advanced Business Communications",
     "batch": "2024",
     "department": "BBA",
+    "school": "FSM"
+  },
+  {
+    "date": "28/12/2026",
+    "day": "Monday",
+    "time": "1:00 to 4:00 PM",
+    "courseCode": "SS1015",
+    "courseName": "Pakistan Studies",
+    "batch": "2026",
+    "department": "AF",
+    "school": "FSM"
+  },
+  {
+    "date": "28/12/2026",
+    "day": "Monday",
+    "time": "1:00 to 4:00 PM",
+    "courseCode": "SS1015",
+    "courseName": "Pakistan Studies",
+    "batch": "2026",
+    "department": "BA",
+    "school": "FSM"
+  },
+  {
+    "date": "28/12/2026",
+    "day": "Monday",
+    "time": "1:00 to 4:00 PM",
+    "courseCode": "BA4007",
+    "courseName": "Empowering Organizations with Analytics and Data Visualization",
+    "batch": "2023",
+    "department": "BA",
     "school": "FSM"
   },
   {
@@ -2533,26 +2533,6 @@
     "date": "29/12/2026",
     "day": "Tuesday",
     "time": "9:00 to 12:00 PM",
-    "courseCode": "SS1015",
-    "courseName": "Pakistan Studies",
-    "batch": "2026",
-    "department": "AF",
-    "school": "FSM"
-  },
-  {
-    "date": "29/12/2026",
-    "day": "Tuesday",
-    "time": "9:00 to 12:00 PM",
-    "courseCode": "SS1015",
-    "courseName": "Pakistan Studies",
-    "batch": "2026",
-    "department": "BA",
-    "school": "FSM"
-  },
-  {
-    "date": "29/12/2026",
-    "day": "Tuesday",
-    "time": "9:00 to 12:00 PM",
     "courseCode": "AF2003",
     "courseName": "Management Accounting",
     "batch": "2025",
@@ -2567,6 +2547,16 @@
     "courseName": "Data Structures and Business Applications - Lab",
     "batch": "2024",
     "department": "BA",
+    "school": "FSM"
+  },
+  {
+    "date": "29/12/2026",
+    "day": "Tuesday",
+    "time": "9:00 to 12:00 PM",
+    "courseCode": "AF2005",
+    "courseName": "Cost and Management Accounting",
+    "batch": "2024",
+    "department": "AF",
     "school": "FSM"
   },
   {
@@ -2692,21 +2682,21 @@
   {
     "date": "31/12/2026",
     "day": "Thursday",
-    "time": "9:00 to 12:00 PM",
-    "courseCode": "FL1003",
-    "courseName": "Introduction to Financial Accounting Lab",
-    "batch": "2026",
-    "department": "BA",
-    "school": "FSM"
-  },
-  {
-    "date": "31/12/2026",
-    "day": "Thursday",
     "time": "1:00 to 4:00 PM",
     "courseCode": "CS3003",
     "courseName": "Management Information Systems",
     "batch": "2024",
     "department": "AF",
+    "school": "FSM"
+  },
+  {
+    "date": "31/12/2026",
+    "day": "Thursday",
+    "time": "9:00 to 12:00 PM",
+    "courseCode": "FL1003",
+    "courseName": "Introduction to Financial Accounting Lab",
+    "batch": "2026",
+    "department": "BA",
     "school": "FSM"
   },
   {
@@ -2732,7 +2722,7 @@
   {
     "date": "01/01/2027",
     "day": "Friday",
-    "time": "1:00 to 4:00 PM",
+    "time": "1:30 to 4:30 PM",
     "courseCode": "MG4066",
     "courseName": "Managing Virtual Global Teams",
     "batch": "2023",
@@ -2752,7 +2742,7 @@
   {
     "date": "01/01/2027",
     "day": "Friday",
-    "time": "1:00 to 4:00 PM",
+    "time": "1:30 to 4:30 PM",
     "courseCode": "CL1001",
     "courseName": "IT in Business - Lab",
     "batch": "2026",
@@ -2773,9 +2763,9 @@
     "date": "02/01/2027",
     "day": "Saturday",
     "time": "1:00 to 4:00 PM",
-    "courseCode": "AF4006",
-    "courseName": "Investment Anal. and Mgmt.",
-    "batch": "2023",
+    "courseCode": "AF2001",
+    "courseName": "Corporate Accounting – I",
+    "batch": "2025",
     "department": "AF",
     "school": "FSM"
   },
@@ -2793,10 +2783,10 @@
     "date": "02/01/2027",
     "day": "Saturday",
     "time": "1:00 to 4:00 PM",
-    "courseCode": "AF2001",
-    "courseName": "Corporate Accounting – I",
-    "batch": "2025",
-    "department": "AF",
+    "courseCode": "CL1001",
+    "courseName": "IT in Business - Lab",
+    "batch": "2026",
+    "department": "FT",
     "school": "FSM"
   },
   {
@@ -2813,10 +2803,10 @@
     "date": "02/01/2027",
     "day": "Saturday",
     "time": "1:00 to 4:00 PM",
-    "courseCode": "CL1001",
-    "courseName": "IT in Business - Lab",
-    "batch": "2026",
-    "department": "FT",
+    "courseCode": "AF4006",
+    "courseName": "Investment Anal. and Mgmt.",
+    "batch": "2023",
+    "department": "AF",
     "school": "FSM"
   },
   {
@@ -2974,9 +2964,9 @@
     "day": "Thursday",
     "time": "9:00 to 12:00 PM",
     "courseCode": "LG2009",
-    "courseName": "Data Analysis for Business II - Lab",
+    "courseName": "Data Analysis for Business II - Lab Business II - Lab",
     "batch": "2025",
-    "department": "AF",
+    "department": "BA",
     "school": "FSM"
   },
   {
@@ -3002,11 +2992,11 @@
   {
     "date": "08/01/2027",
     "day": "Friday",
-    "time": "1:00 to 4:00 PM",
+    "time": "1:30 to 4:30 PM",
     "courseCode": "LG2009",
-    "courseName": "Data Analysis for Business II - Lab Business II - Lab",
+    "courseName": "Data Analysis for Business II - Lab",
     "batch": "2025",
-    "department": "BA",
+    "department": "AF",
     "school": "FSM"
   },
   {
@@ -3110,16 +3100,6 @@
     "school": "FSE"
   },
   {
-    "date": "16/12/2026",
-    "day": "Wednesday",
-    "time": "9:00 to 12:00 PM",
-    "courseCode": "NS1007",
-    "courseName": "Applied Physics",
-    "batch": "2025",
-    "department": "EE",
-    "school": "FSE"
-  },
-  {
     "date": "17/12/2026",
     "day": "Thursday",
     "time": "9:00 to 12:00 PM",
@@ -3190,16 +3170,6 @@
     "school": "FSE"
   },
   {
-    "date": "18/12/2026",
-    "day": "Friday",
-    "time": "1:00 to 4:00 PM",
-    "courseCode": "ME2002",
-    "courseName": "Applied Thermodynamics",
-    "batch": "2023",
-    "department": "EE",
-    "school": "FSE"
-  },
-  {
     "date": "19/12/2026",
     "day": "Saturday",
     "time": "9:00 to 12:00 PM",
@@ -3250,11 +3220,21 @@
     "school": "FSE"
   },
   {
+    "date": "19/12/2026",
+    "day": "Saturday",
+    "time": "9:00 to 12:00 PM",
+    "courseCode": "NS1007",
+    "courseName": "Applied Physics",
+    "batch": "2025",
+    "department": "EE",
+    "school": "FSE"
+  },
+  {
     "date": "21/12/2026",
     "day": "Monday",
     "time": "9:00 to 12:00 PM",
-    "courseCode": "CS1009",
-    "courseName": "Applications of Information Communication Technologies",
+    "courseCode": "SS1015",
+    "courseName": "Pakistan Studies",
     "batch": "2026",
     "department": "CE",
     "school": "FSE"
@@ -3263,8 +3243,8 @@
     "date": "21/12/2026",
     "day": "Monday",
     "time": "9:00 to 12:00 PM",
-    "courseCode": "CS1009",
-    "courseName": "Applications of Information Communication Technologies",
+    "courseCode": "SS1015",
+    "courseName": "Pakistan Studies",
     "batch": "2026",
     "department": "EE",
     "school": "FSE"
@@ -3313,16 +3293,6 @@
     "date": "22/12/2026",
     "day": "Tuesday",
     "time": "9:00 to 12:00 PM",
-    "courseCode": "EE2012",
-    "courseName": "Computer Organization and Architecture",
-    "batch": "2024",
-    "department": "CE",
-    "school": "FSE"
-  },
-  {
-    "date": "22/12/2026",
-    "day": "Tuesday",
-    "time": "1:00 to 4:00 PM",
     "courseCode": "EE1001",
     "courseName": "Linear Circuit Analysis",
     "batch": "2025",
@@ -3330,11 +3300,21 @@
     "school": "FSE"
   },
   {
+    "date": "22/12/2026",
+    "day": "Tuesday",
+    "time": "9:00 to 12:00 PM",
+    "courseCode": "EE2012",
+    "courseName": "Computer Organization and Architecture",
+    "batch": "2024",
+    "department": "CE",
+    "school": "FSE"
+  },
+  {
     "date": "23/12/2026",
     "day": "Wednesday",
     "time": "9:00 to 12:00 PM",
-    "courseCode": "SS1015",
-    "courseName": "Pakistan Studies",
+    "courseCode": "CS1009",
+    "courseName": "Applications of Information Communication Technologies",
     "batch": "2026",
     "department": "CE",
     "school": "FSE"
@@ -3343,19 +3323,9 @@
     "date": "23/12/2026",
     "day": "Wednesday",
     "time": "9:00 to 12:00 PM",
-    "courseCode": "SS1015",
-    "courseName": "Pakistan Studies",
+    "courseCode": "CS1009",
+    "courseName": "Applications of Information Communication Technologies",
     "batch": "2026",
-    "department": "EE",
-    "school": "FSE"
-  },
-  {
-    "date": "23/12/2026",
-    "day": "Wednesday",
-    "time": "9:00 to 12:00 PM",
-    "courseCode": "EE3006",
-    "courseName": "Embedded Systems",
-    "batch": "2023",
     "department": "EE",
     "school": "FSE"
   },
@@ -3392,16 +3362,16 @@
   {
     "date": "24/12/2026",
     "day": "Thursday",
-    "time": "1:00 to 4:00 PM",
-    "courseCode": "AI4003",
-    "courseName": "Applied Machine Learning",
+    "time": "9:00 to 12:00 PM",
+    "courseCode": "EE3006",
+    "courseName": "Embedded Systems",
     "batch": "2023",
     "department": "EE",
     "school": "FSE"
   },
   {
-    "date": "26/12/2026",
-    "day": "Saturday",
+    "date": "28/12/2026",
+    "day": "Monday",
     "time": "9:00 to 12:00 PM",
     "courseCode": "EE3003",
     "courseName": "Analogue and Digital Communication",
@@ -3410,28 +3380,18 @@
     "school": "FSE"
   },
   {
-    "date": "26/12/2026",
-    "day": "Saturday",
+    "date": "28/12/2026",
+    "day": "Monday",
     "time": "1:00 to 4:00 PM",
-    "courseCode": "CL1009",
-    "courseName": "Applications of Information Communication Technologies - Lab",
-    "batch": "2026",
+    "courseCode": "MT1004",
+    "courseName": "Linear Algebra",
+    "batch": "2025",
     "department": "CE",
     "school": "FSE"
   },
   {
-    "date": "26/12/2026",
-    "day": "Saturday",
-    "time": "1:00 to 4:00 PM",
-    "courseCode": "CL1009",
-    "courseName": "Applications of Information Communication Technologies - Lab",
-    "batch": "2026",
-    "department": "EE",
-    "school": "FSE"
-  },
-  {
-    "date": "26/12/2026",
-    "day": "Saturday",
+    "date": "28/12/2026",
+    "day": "Monday",
     "time": "9:00 to 12:00 PM",
     "courseCode": "EE3010",
     "courseName": "Analogue and Digital Communication",
@@ -3446,16 +3406,6 @@
     "courseCode": "MT1004",
     "courseName": "Linear Algebra",
     "batch": "2025",
-    "department": "CE",
-    "school": "FSE"
-  },
-  {
-    "date": "28/12/2026",
-    "day": "Monday",
-    "time": "1:00 to 4:00 PM",
-    "courseCode": "MT1004",
-    "courseName": "Linear Algebra",
-    "batch": "2025",
     "department": "EE",
     "school": "FSE"
   },
@@ -3463,19 +3413,9 @@
     "date": "29/12/2026",
     "day": "Tuesday",
     "time": "9:00 to 12:00 PM",
-    "courseCode": "NL1002",
-    "courseName": "Physics for Engineers - Lab",
-    "batch": "2026",
-    "department": "CE",
-    "school": "FSE"
-  },
-  {
-    "date": "29/12/2026",
-    "day": "Tuesday",
-    "time": "9:00 to 12:00 PM",
-    "courseCode": "NL1002",
-    "courseName": "Physics for Engineers - Lab",
-    "batch": "2026",
+    "courseCode": "AI4003",
+    "courseName": "Applied Machine Learning",
+    "batch": "2023",
     "department": "EE",
     "school": "FSE"
   },
@@ -3490,112 +3430,42 @@
     "school": "FSE"
   },
   {
-    "date": "29/12/2026",
-    "day": "Tuesday",
-    "time": "1:00 to 4:00 PM",
-    "courseCode": "AL4003",
-    "courseName": "Applied Machine Learning - Lab",
-    "batch": "2023",
-    "department": "EE",
-    "school": "FSE"
-  },
-  {
-    "date": "29/12/2026",
-    "day": "Tuesday",
-    "time": "9:00 to 12:00 PM",
-    "courseCode": "NL1007",
-    "courseName": "Applied Physics - Lab",
-    "batch": "2025",
-    "department": "EE",
-    "school": "FSE"
-  },
-  {
     "date": "30/12/2026",
     "day": "Wednesday",
     "time": "9:00 to 12:00 PM",
-    "courseCode": "ME1001",
-    "courseName": "Engineering Drawing",
+    "courseCode": "MG1008",
+    "courseName": "Occupational Health and Safety",
     "batch": "2026",
-    "department": "EE",
-    "school": "FSE"
-  },
-  {
-    "date": "30/12/2026",
-    "day": "Wednesday",
-    "time": "1:00 to 4:00 PM",
-    "courseCode": "SS2043",
-    "courseName": "Civics and Community Engagement",
-    "batch": "2025",
     "department": "CE",
     "school": "FSE"
   },
   {
     "date": "30/12/2026",
     "day": "Wednesday",
-    "time": "1:00 to 4:00 PM",
-    "courseCode": "EL2004",
-    "courseName": "Electrical Network Analysis - Lab",
-    "batch": "2025",
+    "time": "9:00 to 12:00 PM",
+    "courseCode": "MG1008",
+    "courseName": "Occupational Health and Safety",
+    "batch": "2026",
     "department": "EE",
     "school": "FSE"
   },
   {
-    "date": "30/12/2026",
-    "day": "Wednesday",
+    "date": "31/12/2026",
+    "day": "Thursday",
     "time": "9:00 to 12:00 PM",
-    "courseCode": "EL2001",
-    "courseName": "Electronic Circuit Design - Lab",
+    "courseCode": "ME2002",
+    "courseName": "Applied Thermodynamics",
+    "batch": "2023",
+    "department": "EE",
+    "school": "FSE"
+  },
+  {
+    "date": "31/12/2026",
+    "day": "Thursday",
+    "time": "9:00 to 12:00 PM",
+    "courseCode": "ME2001",
+    "courseName": "Basic Mechanical Engineering",
     "batch": "2024",
-    "department": "EE",
-    "school": "FSE"
-  },
-  {
-    "date": "31/12/2026",
-    "day": "Thursday",
-    "time": "1:00 to 4:00 PM",
-    "courseCode": "CL2011",
-    "courseName": "Fundamentals of Databases - Lab",
-    "batch": "2023",
-    "department": "EE",
-    "school": "FSE"
-  },
-  {
-    "date": "31/12/2026",
-    "day": "Thursday",
-    "time": "1:00 to 4:00 PM",
-    "courseCode": "EL2031",
-    "courseName": "Instrumentation and Measurements - Lab",
-    "batch": "2023",
-    "department": "EE",
-    "school": "FSE"
-  },
-  {
-    "date": "31/12/2026",
-    "day": "Thursday",
-    "time": "1:00 to 4:00 PM",
-    "courseCode": "EL1005",
-    "courseName": "Digital Logic Design - Lab",
-    "batch": "2025",
-    "department": "EE",
-    "school": "FSE"
-  },
-  {
-    "date": "01/01/2027",
-    "day": "Friday",
-    "time": "9:00 to 12:00 PM",
-    "courseCode": "CL2021",
-    "courseName": "Object Oriented Data Structures - Lab",
-    "batch": "2025",
-    "department": "EE",
-    "school": "FSE"
-  },
-  {
-    "date": "01/01/2027",
-    "day": "Friday",
-    "time": "1:00 to 4:00 PM",
-    "courseCode": "EL3006",
-    "courseName": "Embedded Systems - Lab",
-    "batch": "2023",
     "department": "EE",
     "school": "FSE"
   },
@@ -3617,116 +3487,6 @@
     "courseName": "Programming for Engineers",
     "batch": "2025",
     "department": "EE",
-    "school": "FSE"
-  },
-  {
-    "date": "02/01/2027",
-    "day": "Saturday",
-    "time": "9:00 to 12:00 PM",
-    "courseCode": "MG1008",
-    "courseName": "Occupational Health and Safety",
-    "batch": "2026",
-    "department": "EE",
-    "school": "FSE"
-  },
-  {
-    "date": "04/01/2027",
-    "day": "Monday",
-    "time": "1:00 to 4:00 PM",
-    "courseCode": "EL2007",
-    "courseName": "Data Communication and Networks - Lab",
-    "batch": "2024",
-    "department": "CE",
-    "school": "FSE"
-  },
-  {
-    "date": "04/01/2027",
-    "day": "Monday",
-    "time": "1:00 to 4:00 PM",
-    "courseCode": "EL2007",
-    "courseName": "Data Communication and Networks - Lab",
-    "batch": "2024",
-    "department": "EE",
-    "school": "FSE"
-  },
-  {
-    "date": "04/01/2027",
-    "day": "Monday",
-    "time": "1:00 to 4:00 PM",
-    "courseCode": "CL1011",
-    "courseName": "Programming for Engineers - Lab",
-    "batch": "2025",
-    "department": "EE",
-    "school": "FSE"
-  },
-  {
-    "date": "04/01/2027",
-    "day": "Monday",
-    "time": "9:00 to 12:00 PM",
-    "courseCode": "CL1002",
-    "courseName": "Programming Fundamentals - Lab",
-    "batch": "2025",
-    "department": "CE",
-    "school": "FSE"
-  },
-  {
-    "date": "05/01/2027",
-    "day": "Tuesday",
-    "time": "9:00 to 12:00 PM",
-    "courseCode": "EL1001",
-    "courseName": "Linear Circuit Analysis - Lab",
-    "batch": "2025",
-    "department": "EE",
-    "school": "FSE"
-  },
-  {
-    "date": "05/01/2027",
-    "day": "Tuesday",
-    "time": "1:00 to 4:00 PM",
-    "courseCode": "EL3031",
-    "courseName": "Digital Signal Processing - Lab",
-    "batch": "2024",
-    "department": "CE",
-    "school": "FSE"
-  },
-  {
-    "date": "06/01/2027",
-    "day": "Wednesday",
-    "time": "1:00 to 4:00 PM",
-    "courseCode": "ME2001",
-    "courseName": "Basic Mechanical Engineering",
-    "batch": "2024",
-    "department": "EE",
-    "school": "FSE"
-  },
-  {
-    "date": "06/01/2027",
-    "day": "Wednesday",
-    "time": "9:00 to 12:00 PM",
-    "courseCode": "EL1004",
-    "courseName": "Electronic Devices and Circuits - Lab",
-    "batch": "2025",
-    "department": "CE",
-    "school": "FSE"
-  },
-  {
-    "date": "07/01/2027",
-    "day": "Thursday",
-    "time": "9:00 to 12:00 PM",
-    "courseCode": "CL1004",
-    "courseName": "Object Oriented Programming - Lab",
-    "batch": "2025",
-    "department": "CE",
-    "school": "FSE"
-  },
-  {
-    "date": "07/01/2027",
-    "day": "Thursday",
-    "time": "1:00 to 4:00 PM",
-    "courseCode": "EL2012",
-    "courseName": "Computer Organization and Architecture-Lab",
-    "batch": "2024",
-    "department": "CE",
     "school": "FSE"
   }
 ]
