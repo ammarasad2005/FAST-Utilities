@@ -4,7 +4,10 @@ import { useState, useEffect, useMemo, useRef } from 'react';
 import {
   getSemesterStartDate,
   getSemesterEndDate,
+  getFinalExamsStartDate,
   getFinalExamsEndDate,
+  getLastDayOfClassesDate,
+  getFinalExamsDayNumber,
   getSemesterWeekNumber,
   getSemesterProgress,
   getSemesterMilestones,
@@ -16,7 +19,7 @@ interface SemesterTimelineProps {
   semesterName?: string;
 }
 
-type Phase = 'before' | 'live' | 'final' | 'complete';
+type Phase = 'before' | 'live' | 'deadweek' | 'exams' | 'complete';
 
 // ── Color interpolation: green → amber → red ──
 // Concept palette: #7D8797 (void) → #18A36B (start) → #DCA12D (middle) → #D94A59 (end)
@@ -84,7 +87,9 @@ export function SemesterTimeline({ semesterName }: SemesterTimelineProps) {
   const data = useMemo(() => {
     const startISO = getSemesterStartDate();
     const endISO = getSemesterEndDate();
+    const finalsStartISO = getFinalExamsStartDate();
     const finalsEndISO = getFinalExamsEndDate();
+    const lastDayISO = getLastDayOfClassesDate();
     if (!startISO || !endISO) return null;
 
     const progress = getSemesterProgress(now) ?? 0;
@@ -92,20 +97,38 @@ export function SemesterTimeline({ semesterName }: SemesterTimelineProps) {
     const milestones = getSemesterMilestones();
     const daysToStart = daysUntil(startISO, now);
     const daysToEnd = daysUntil(endISO, now);
+    const daysToFinalsStart = finalsStartISO ? daysUntil(finalsStartISO, now) : null;
+    const daysToFinalsEnd = finalsEndISO ? daysUntil(finalsEndISO, now) : null;
+    const examsDay = getFinalExamsDayNumber(now);
     const duration = formatMonthsWeeksDays(startISO, endISO, now);
 
     const today = new Date(now);
     today.setHours(0, 0, 0, 0);
     const start = new Date(startISO + 'T00:00:00');
     const end = new Date(endISO + 'T00:00:00');
+    const finalsStart = finalsStartISO ? new Date(finalsStartISO + 'T00:00:00') : null;
     const finalsEnd = finalsEndISO ? new Date(finalsEndISO + 'T00:00:00') : end;
     const totalWeeks = Math.max(1, Math.round((end.getTime() - start.getTime()) / (7 * 24 * 60 * 60 * 1000)));
 
+    // ── 5-phase model ──
+    // before:    today < semester start
+    // live:      start ≤ today ≤ last day of classes  (regular classes ongoing)
+    // deadweek:  last day < today < finals start       (study break between classes and finals)
+    // exams:     finals start ≤ today ≤ finals end     (final examinations in progress)
+    // complete:  today > finals end
     let phase: Phase;
-    if (today < start) phase = 'before';
-    else if (today > finalsEnd) phase = 'complete';
-    else if (progress >= 80) phase = 'final';
-    else phase = 'live';
+    if (today < start) {
+      phase = 'before';
+    } else if (finalsEnd && today > finalsEnd) {
+      phase = 'complete';
+    } else if (finalsStart && today >= finalsStart) {
+      phase = 'exams';
+    } else if (lastDayISO && today > new Date(lastDayISO + 'T00:00:00')) {
+      // After last day of classes but before finals start → dead week
+      phase = 'deadweek';
+    } else {
+      phase = 'live';
+    }
 
     const clampedPct = Math.max(0, Math.min(100, progress));
     const barColor = interpolateColor(clampedPct);
@@ -128,17 +151,47 @@ export function SemesterTimeline({ semesterName }: SemesterTimelineProps) {
       metaText = `100%`;
       detailValue = formatDurationText(duration);
       detailCaption = 'total semester duration';
-    } else if (phase === 'final') {
-      statusText = 'FINAL STRETCH';
-      primaryText = `${daysToEnd}d left`;
-      metaText = `Week ${weekNum} of ${totalWeeks} · ${Math.round(clampedPct)}%`;
-      const remMonths = Math.floor(daysToEnd / 30.44);
-      const remDaysAfter = daysToEnd - Math.floor(remMonths * 30.44);
-      const remWeeks = Math.floor(remDaysAfter / 7);
-      const remDays = remDaysAfter - remWeeks * 7;
-      detailValue = formatDurationText({ months: remMonths, weeks: remWeeks, days: remDays });
-      detailCaption = 'remaining until the semester ends';
+    } else if (phase === 'deadweek') {
+      // Dead Week: between last day of classes and start of final exams.
+      // Show countdown to finals start; meta shows when classes ended.
+      statusText = 'DEAD WEEK';
+      const daysLeft = daysToFinalsStart ?? 0;
+      primaryText = daysLeft > 0 ? `${daysLeft}d to finals` : 'Finals tomorrow';
+      const lastDayDate = lastDayISO ? new Date(lastDayISO + 'T00:00:00') : end;
+      metaText = `Classes ended ${lastDayDate.toLocaleDateString('en-US', { month: 'short', day: 'numeric' })}`;
+      // Detail: time from last class until finals start (the dead-week duration)
+      if (finalsStart && lastDayISO) {
+        const deadWeekDays = Math.round((finalsStart.getTime() - new Date(lastDayISO + 'T00:00:00').getTime()) / (1000 * 60 * 60 * 24));
+        detailValue = `${deadWeekDays} day${deadWeekDays !== 1 ? 's' : ''}`;
+        detailCaption = 'of study break before final exams begin';
+      } else {
+        detailValue = formatDurationText(duration);
+        detailCaption = 'elapsed since the semester began';
+      }
+    } else if (phase === 'exams') {
+      // Final Exams: show day X of Y for the finals period.
+      statusText = 'FINAL EXAMS';
+      if (examsDay) {
+        primaryText = `Day ${examsDay.current} of ${examsDay.total}`;
+      } else {
+        primaryText = 'In progress';
+      }
+      metaText = finalsEnd ? `Ends ${finalsEnd.toLocaleDateString('en-US', { month: 'short', day: 'numeric' })}` : `${Math.round(clampedPct)}%`;
+      // Detail: days remaining in the finals period
+      if (daysToFinalsEnd !== null && daysToFinalsEnd > 0) {
+        const weeksLeft = Math.floor(daysToFinalsEnd / 7);
+        const daysLeft = daysToFinalsEnd - weeksLeft * 7;
+        detailValue = formatDurationText({ months: 0, weeks: weeksLeft, days: daysLeft });
+        detailCaption = 'remaining in the final examination period';
+      } else if (daysToFinalsEnd === 0) {
+        detailValue = 'Today';
+        detailCaption = 'is the last day of final examinations';
+      } else {
+        detailValue = formatDurationText(duration);
+        detailCaption = 'elapsed since the semester began';
+      }
     } else {
+      // live (regular session)
       statusText = 'IN SESSION';
       primaryText = `Week ${weekNum}`;
       metaText = `${weekNum} of ${totalWeeks} · ${Math.round(clampedPct)}%`;
@@ -160,6 +213,18 @@ export function SemesterTimeline({ semesterName }: SemesterTimelineProps) {
   const startDateObj = new Date(startISO + 'T00:00:00');
   const endDateObj = new Date((finalsEndISO || endISO) + 'T00:00:00');
   const todayStr = new Date(now).toLocaleDateString('en-US', { month: 'short', day: 'numeric' });
+
+  // Phase-specific orb treatment:
+  // - live:    steady pulse (classes in session)
+  // - exams:   faster pulse (urgency)
+  // - deadweek: no pulse (paused — between classes and finals)
+  // - complete: no pulse (done)
+  // - before:  no pulse (not started)
+  const orbPulse = phase === 'live' ? 'animate-pulse' : phase === 'exams' ? 'animate-pulse' : '';
+  const orbStyle: React.CSSProperties = {
+    backgroundColor: barColor,
+    boxShadow: `0 0 0 3px ${barColor}26`,
+  };
 
   return (
     <div className="relative hidden md:block flex-1 max-w-[560px]" ref={widgetRef}>
@@ -187,11 +252,8 @@ export function SemesterTimeline({ semesterName }: SemesterTimelineProps) {
           <span className="flex items-center gap-2 min-w-0">
             {/* Live orb */}
             <span
-              className="w-[8px] h-[8px] rounded-full shrink-0 transition-colors duration-300"
-              style={{
-                backgroundColor: barColor,
-                boxShadow: `0 0 0 3px ${barColor}26`,
-              }}
+              className={`w-[8px] h-[8px] rounded-full shrink-0 transition-colors duration-300 ${orbPulse}`}
+              style={orbStyle}
             />
             <span className="min-w-0">
               <span

@@ -279,6 +279,42 @@ export function getFinalExamsEndDate(): string | null {
 }
 
 /**
+ * Returns the "Last Day of Classes" ISO date, or null.
+ * Used to detect the "dead week" gap between end of classes and start of finals.
+ */
+export function getLastDayOfClassesDate(): string | null {
+  const cal = getCalendar();
+  if (!cal?.keyDates) return null;
+  const lastDay = cal.keyDates.find(
+    (k) => k.label.toLowerCase().includes('last day of classes')
+  );
+  return lastDay?.date ?? null;
+}
+
+/**
+ * Returns the current final-exams day number and total days in the finals period.
+ * Example: if finals run Dec 14 → Jan 8 (26 days inclusive) and today is Dec 25,
+ * returns { current: 12, total: 26 }.
+ *
+ * Returns null if finals dates are unavailable or today is outside the finals window.
+ */
+export function getFinalExamsDayNumber(now: Date = new Date()): { current: number; total: number } | null {
+  const startISO = getFinalExamsStartDate();
+  const endISO = getFinalExamsEndDate();
+  if (!startISO || !endISO) return null;
+  const today = new Date(now);
+  today.setHours(0, 0, 0, 0);
+  const start = new Date(startISO + 'T00:00:00');
+  const end = new Date(endISO + 'T00:00:00');
+  if (isNaN(start.getTime()) || isNaN(end.getTime())) return null;
+  if (today < start || today > end) return null;
+  const diffMs = today.getTime() - start.getTime();
+  const diffDays = Math.floor(diffMs / (1000 * 60 * 60 * 24));
+  const totalDays = Math.floor((end.getTime() - start.getTime()) / (1000 * 60 * 60 * 24)) + 1;
+  return { current: diffDays + 1, total: totalDays };
+}
+
+/**
  * Returns the current semester week number (1-based).
  * Week 1 starts on the semester's first day. Returns null if before start
  * or after the semester ends.

@@ -11,7 +11,7 @@ import {
   type TimetableResultPreference,
   type UserConfig,
 } from '@/lib/timetable-live';
-import { clampMondayToSemesterStart, isBeforeSemesterStart, getEffectiveToday } from '@/lib/dates';
+import { clampMondayToSemesterStart, isBeforeSemesterStart, getEffectiveToday, getSemesterStartDate, getSemesterEndDate, getFinalExamsStartDate, getFinalExamsEndDate, getLastDayOfClassesDate } from '@/lib/dates';
 
 // eslint-disable-next-line
 const fscRaw: RawTimetableJSON = require('../../public/data/timetable.json');
@@ -364,6 +364,39 @@ export function DesktopTicker({
   const status = useMemo((): TickerStatus | null => {
     if (relevantEntries.length === 0) return null;
 
+    // ── Dead-week / Exams guard ──────────────────────────────────────────
+    // When the regular session has ended (today > last day of classes), the
+    // recurring weekly class schedule no longer applies. Showing "Next Up:
+    // Algo in 3 days" would be misleading — there are no more regular classes.
+    // We suppress the ticker status during:
+    //   - dead week (last day of classes < today < finals start)
+    //   - exams period (finals start ≤ today ≤ finals end)
+    // The SemesterTimeline component handles the visual indication for these
+    // phases; DesktopTicker should just show the clock + a contextual note.
+    const startISO = getSemesterStartDate();
+    const endISO = getSemesterEndDate();
+    const lastDayISO = getLastDayOfClassesDate();
+    const finalsStartISO = getFinalExamsStartDate();
+    const finalsEndISO = getFinalExamsEndDate();
+    if (startISO && endISO) {
+      const today = new Date(now);
+      today.setHours(0, 0, 0, 0);
+      const start = new Date(startISO + 'T00:00:00');
+      const lastDay = lastDayISO ? new Date(lastDayISO + 'T00:00:00') : new Date(endISO + 'T00:00:00');
+      const finalsStart = finalsStartISO ? new Date(finalsStartISO + 'T00:00:00') : null;
+      const finalsEnd = finalsEndISO ? new Date(finalsEndISO + 'T00:00:00') : null;
+      
+      // Only suppress if we're past the last day of classes
+      if (today > lastDay) {
+        // If we're in exams period OR before finals start (dead week), suppress
+        const inExams = finalsStart && today >= finalsStart && (!finalsEnd || today <= finalsEnd);
+        const inDeadWeek = !finalsStart || today < finalsStart;
+        if (inExams || inDeadWeek) {
+          return null;
+        }
+      }
+    }
+
     // Before semester start: no class can be "ongoing" — today is in pre-semester
     // period, so all classes are future events relative to the semester start week.
     const beforeStart = isBeforeSemesterStart();
@@ -518,6 +551,28 @@ export function DesktopTicker({
     };
   }, [relevantEntries, currentDay, currentMins, todayISO, sheetToMeta, now]);
 
+  // ── Phase detection for contextual messaging (mirrors SemesterTimeline logic) ──
+  // Must be declared before any early returns to satisfy React Hooks rules.
+  const phaseContext = useMemo(() => {
+    const startISO = getSemesterStartDate();
+    const endISO = getSemesterEndDate();
+    const lastDayISO = getLastDayOfClassesDate();
+    const finalsStartISO = getFinalExamsStartDate();
+    const finalsEndISO = getFinalExamsEndDate();
+    if (!startISO || !endISO) return { phase: 'unknown' as const };
+    const today = new Date(now);
+    today.setHours(0, 0, 0, 0);
+    const start = new Date(startISO + 'T00:00:00');
+    const lastDay = lastDayISO ? new Date(lastDayISO + 'T00:00:00') : new Date(endISO + 'T00:00:00');
+    const finalsStart = finalsStartISO ? new Date(finalsStartISO + 'T00:00:00') : null;
+    const finalsEnd = finalsEndISO ? new Date(finalsEndISO + 'T00:00:00') : null;
+    if (today < start) return { phase: 'before' as const };
+    if (finalsEnd && today > finalsEnd) return { phase: 'complete' as const };
+    if (finalsStart && today >= finalsStart) return { phase: 'exams' as const };
+    if (today > lastDay) return { phase: 'deadweek' as const };
+    return { phase: 'live' as const };
+  }, [now]);
+
   // ─── Early Return for Hydration (Must be after all Hooks) ───────────────
   if (!mounted) {
     return <div className="hidden md:block mb-12 h-[180px] opacity-0" aria-hidden="true" />;
@@ -538,7 +593,21 @@ export function DesktopTicker({
     year: 'numeric'
   });
 
+  // ── Phase detection for contextual messaging (mirrors SemesterTimeline logic) ──
+  // (Declared above, before early returns, to satisfy React Hooks rules.)
+
   if (relevantEntries.length === 0) {
+    // Contextual messaging for non-live phases
+    const phaseMessage = phaseContext.phase === 'deadweek'
+      ? 'Dead week — regular classes have ended. Final exams begin soon.'
+      : phaseContext.phase === 'exams'
+      ? 'Final examinations in progress. Check the exam schedule for your slots.'
+      : phaseContext.phase === 'complete'
+      ? 'Semester complete. No active classes to track.'
+      : isSummer
+      ? 'No summer courses selected. Live class tracking will appear here once selected.'
+      : 'No preferences detected. Live class tracking will appear here once saved.';
+
     return (
       <div className="hidden md:block mb-10 animate-in fade-in slide-in-from-top-4 duration-700">
         <div className="flex flex-col gap-0.5 items-start">
@@ -556,9 +625,38 @@ export function DesktopTicker({
         </div>
         <div className="mt-6 border-t border-[var(--color-border)] pt-4 opacity-50">
           <p className="text-[11px] text-[var(--color-text-tertiary)] max-w-sm leading-relaxed font-mono">
-            {isSummer 
-              ? 'No summer courses selected. Live class tracking will appear here once selected.'
-              : 'No preferences detected. Live class tracking will appear here once saved.'}
+            {phaseMessage}
+          </p>
+        </div>
+      </div>
+    );
+  }
+
+  // Even when relevantEntries exist, if we're in dead-week/exams phase,
+  // suppress the live class ticker (status will be null from the guard above)
+  // and show a contextual message instead.
+  if (status === null && (phaseContext.phase === 'deadweek' || phaseContext.phase === 'exams')) {
+    const phaseMessage = phaseContext.phase === 'deadweek'
+      ? 'Dead week — regular classes have ended. Final exams begin soon.'
+      : 'Final examinations in progress. Check the exam schedule for your slots.';
+    return (
+      <div className="hidden md:block mb-10 animate-in fade-in slide-in-from-top-4 duration-700">
+        <div className="flex flex-col gap-0.5 items-start">
+          <div className="flex items-baseline gap-3">
+            <h2 className="font-clock text-5xl tracking-tighter text-[var(--color-text-primary)] opacity-80 select-none">
+              {timeStr.split(':').slice(0, 2).join(':')}
+              <span className="opacity-20 inline-block w-[0.4em] text-center">
+                <span className="animate-pulse">:</span>
+              </span>
+              {timeStr.split(':').slice(2).join('')}
+            </h2>
+            <span className="font-display text-2xl font-bold text-[var(--color-text-secondary)] select-none uppercase">{period}</span>
+          </div>
+          <p className="font-mono text-[10px] uppercase tracking-[0.2em] text-[var(--color-text-tertiary)] font-bold">{dateStr}</p>
+        </div>
+        <div className="mt-6 border-t border-[var(--color-border)] pt-4 opacity-50">
+          <p className="text-[11px] text-[var(--color-text-tertiary)] max-w-sm leading-relaxed font-mono">
+            {phaseMessage}
           </p>
         </div>
       </div>
